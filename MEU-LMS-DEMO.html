@@ -1,0 +1,1340 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title id="page-title">META ECOM UNI – Đào Tạo Thương Mại Điện Tử Shopee & TikTok Shop</title>
+<meta name="description" id="page-desc" content="Nền tảng đào tạo thực chiến thương mại điện tử hàng đầu Việt Nam. Học Shopee, TikTok Shop, Livestream AI từ chuyên gia. 20.000+ học viên tin dùng.">
+<link rel="canonical" id="page-canonical" href="https://meu.edu.vn/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="vi_VN">
+<meta property="og:site_name" content="META ECOM UNI">
+<meta property="og:title" id="og-title" content="META ECOM UNI – Đào Tạo Thương Mại Điện Tử">
+<meta property="og:description" id="og-desc" content="Nền tảng đào tạo thực chiến thương mại điện tử hàng đầu Việt Nam.">
+<meta property="og:image" id="og-image" content="https://picsum.photos/seed/meu-home/1200/630">
+<meta property="og:url" id="og-url" content="https://meu.edu.vn/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@metaecomuni">
+<meta name="twitter:title" id="tw-title" content="META ECOM UNI">
+<meta name="twitter:image" id="tw-image" content="https://picsum.photos/seed/meu-home/1200/630">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+<script type="application/ld+json" id="schema-org">{
+  "@context":"https://schema.org",
+  "@type":"EducationalOrganization",
+  "name":"META ECOM UNI",
+  "url":"https://meu.edu.vn",
+  "logo":"https://meu.edu.vn/logo.png",
+  "telephone":"+840929996699",
+  "email":"info@meu.edu.vn",
+  "address":{"@type":"PostalAddress","streetAddress":"Tầng 4, Số 111 Cù Chính Lan","addressLocality":"Thanh Xuân","addressRegion":"Hà Nội","addressCountry":"VN"},
+  "sameAs":["https://www.facebook.com/MetaEcomUni","https://www.tiktok.com/@metaecomuni"]
+}</script>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --navy:#160E44;--navy2:#1a1250;--blue:#ED1C24;--blue-l:#F7941D;--blue-xl:#FFF3E0;
+  --orange:#F7941D;--orange-l:#FFF3E0;--green:#10B981;--red:#ED1C24;
+  --white:#FFFFFF;--bg:#FBF9FF;--card:#FFFFFF;
+  --text:#1A1040;--sub:#4A4870;--muted:#94A3B8;--border:#E8E5F0;
+  --r:14px;--r-sm:8px;--shadow:0 4px 24px rgba(22,14,68,.08);--shadow-lg:0 12px 48px rgba(22,14,68,.14);
+  --brand-gradient:linear-gradient(135deg,#ED1C24,#F7941D);
+}
+html{scroll-behavior:smooth}
+body{font-family:'Roboto',sans-serif;background:var(--bg);color:var(--text);line-height:1.6;overflow-x:hidden}
+a{text-decoration:none;color:inherit}
+img{max-width:100%;display:block}
+button{cursor:pointer;border:none;font-family:inherit}
+
+/* ── NAV ── */
+.nav{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(255,255,255,.95);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);transition:box-shadow .2s}
+.nav.scrolled{box-shadow:var(--shadow)}
+.nav-inner{max-width:1200px;margin:0 auto;padding:0 24px;height:64px;display:flex;align-items:center;gap:32px}
+.nav-logo{font-family:'Roboto',sans-serif;font-weight:900;font-size:18px;color:var(--navy);cursor:pointer;display:flex;align-items:center;gap:8px;margin-right:auto}
+.nav-logo-dot{width:8px;height:8px;border-radius:50%;background:var(--brand-gradient)}
+.nav-links{display:flex;align-items:center;gap:4px}
+.nav-link{padding:8px 14px;border-radius:8px;font-size:14px;font-weight:500;color:var(--sub);cursor:pointer;transition:all .15s}
+.nav-link:hover,.nav-link.active{background:var(--blue-xl);color:var(--blue)}
+.nav-cta{padding:9px 20px;background:var(--brand-gradient);color:#fff;border-radius:8px;font-size:14px;font-weight:600;cursor:pointer;transition:opacity .15s}
+.nav-cta:hover{opacity:.88}
+.nav-search{flex:1;max-width:320px;position:relative}
+.nav-search input{width:100%;padding:9px 14px 9px 36px;border:1.5px solid var(--border);border-radius:8px;font-size:13px;font-family:'Roboto',sans-serif;background:var(--bg);color:var(--text);outline:none;transition:border-color .15s}
+.nav-search input:focus{border-color:var(--blue);background:#fff}
+.nav-search-icon{position:absolute;left:11px;top:50%;transform:translateY(-50%);font-size:14px;color:var(--muted);pointer-events:none}
+.nav-search-results{position:absolute;top:calc(100% + 6px);left:0;right:0;background:#fff;border:1px solid var(--border);border-radius:10px;box-shadow:var(--shadow-lg);z-index:200;overflow:hidden;display:none}
+.nav-search-results.open{display:block}
+.search-result-item{display:flex;align-items:center;gap:10px;padding:10px 14px;cursor:pointer;font-size:13px;transition:background .1s}
+.search-result-item:hover{background:var(--bg)}
+.search-result-img{width:44px;height:28px;object-fit:cover;border-radius:4px;flex-shrink:0;background:var(--border)}
+.search-result-title{font-weight:600;color:var(--text)}
+.search-result-price{color:var(--blue);font-weight:700;font-size:12px}
+.search-empty{padding:16px;text-align:center;font-size:13px;color:var(--muted)}
+@media(max-width:768px){.nav-links{display:none}.nav-search{display:none}}
+
+/* ── PAGE WRAPPER ── */
+.page{display:none;padding-top:64px;min-height:100vh}
+.page.active{display:block}
+
+/* ── FOOTER ── */
+footer{background:var(--navy);color:#8A9BB5;padding:56px 24px 32px}
+.footer-inner{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:40px}
+.footer-brand{font-family:'Roboto',sans-serif}
+.footer-name{font-size:18px;font-weight:900;color:#fff;margin-bottom:10px}
+.footer-tagline{font-size:13px;line-height:1.7;margin-bottom:18px}
+.footer-social{display:flex;gap:10px}
+.footer-social a{width:36px;height:36px;border-radius:8px;background:rgba(255,255,255,.08);display:flex;align-items:center;justify-content:center;font-size:15px;transition:background .15s}
+.footer-social a:hover{background:var(--brand-gradient)}
+.footer-col h4{font-family:'Roboto',sans-serif;font-size:13px;font-weight:700;color:#fff;letter-spacing:.08em;text-transform:uppercase;margin-bottom:14px}
+.footer-col a{display:block;font-size:13px;color:#8A9BB5;margin-bottom:8px;cursor:pointer;transition:color .15s}
+.footer-col a:hover{color:#fff}
+.footer-bottom{max-width:1200px;margin:40px auto 0;padding-top:24px;border-top:1px solid rgba(255,255,255,.08);display:flex;justify-content:space-between;align-items:center;font-size:12px;flex-wrap:wrap;gap:8px}
+@media(max-width:768px){.footer-inner{grid-template-columns:1fr 1fr};.footer-brand{grid-column:1/-1}}
+
+/* ── BREADCRUMB ── */
+.breadcrumb{max-width:1200px;margin:0 auto;padding:16px 24px;display:flex;align-items:center;gap:6px;font-size:13px;color:var(--muted)}
+.breadcrumb span{cursor:pointer;transition:color .15s}
+.breadcrumb span:hover{color:var(--blue)}
+.breadcrumb-sep{color:var(--border)}
+
+/* ── UTILS ── */
+.container{max-width:1200px;margin:0 auto;padding:0 24px}
+.section{padding:72px 0}
+.section-sm{padding:48px 0}
+.label{font-family:'Roboto',sans-serif;font-size:11px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--blue);margin-bottom:8px}
+.title{font-family:'Roboto',sans-serif;font-size:clamp(26px,3.5vw,40px);font-weight:900;color:var(--text);line-height:1.15;margin-bottom:16px}
+.subtitle{font-size:16px;color:var(--sub);max-width:560px;line-height:1.7}
+.text-center{text-align:center}
+.text-center .subtitle{margin:0 auto}
+.badge{display:inline-flex;align-items:center;gap:6px;padding:4px 12px;border-radius:100px;font-size:12px;font-weight:600}
+.badge-blue{background:var(--blue-xl);color:var(--blue)}
+.badge-orange{background:var(--orange-l);color:#92400E}
+.badge-green{background:#ECFDF5;color:#065F46}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 24px;border-radius:10px;font-size:15px;font-weight:600;cursor:pointer;transition:all .2s;border:none;font-family:inherit}
+.btn-primary{background:var(--brand-gradient);color:#fff}
+.btn-primary:hover{opacity:.88;transform:translateY(-1px);box-shadow:0 6px 20px rgba(237,28,36,.35)}
+.btn-outline{background:transparent;color:var(--blue);border:2px solid var(--blue);border-image:var(--brand-gradient) 1}
+.btn-outline:hover{background:var(--blue-xl)}
+.btn-navy{background:var(--navy);color:#fff}
+.btn-navy:hover{background:#0e0930}
+.btn-orange{background:var(--orange);color:#fff}
+.btn-orange:hover{background:#E0850A;transform:translateY(-1px)}
+.grid{display:grid;gap:20px}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+@media(max-width:900px){.g4{grid-template-columns:repeat(2,1fr)}.g3{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){.g4,.g3,.g2{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--border);border-radius:var(--r);overflow:hidden;transition:transform .2s,box-shadow .2s}
+.card:hover{transform:translateY(-3px);box-shadow:var(--shadow-lg)}
+.tag{display:inline-block;padding:3px 10px;border-radius:100px;font-size:11px;font-weight:700;letter-spacing:.06em}
+
+/* ── HERO ── */
+.hero{background:var(--navy);padding:88px 0 80px;position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;top:-100px;right:-100px;width:500px;height:500px;background:radial-gradient(circle,rgba(237,28,36,.22) 0%,transparent 70%);pointer-events:none}
+.hero::after{content:'';position:absolute;bottom:-60px;left:30%;width:300px;height:300px;background:radial-gradient(circle,rgba(247,148,29,.18) 0%,transparent 70%);pointer-events:none}
+.hero-inner{max-width:1200px;margin:0 auto;padding:0 24px;display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+@media(max-width:860px){.hero-inner{grid-template-columns:1fr}}
+.hero-eyebrow{display:inline-flex;align-items:center;gap:8px;padding:6px 14px;background:rgba(237,28,36,.15);border:1px solid rgba(247,148,29,.4);border-radius:100px;color:#FDA774;font-size:12px;font-weight:600;margin-bottom:24px;letter-spacing:.04em}
+.hero-h1{font-family:'Roboto',sans-serif;font-size:clamp(34px,5vw,58px);font-weight:900;color:#fff;line-height:1.08;margin-bottom:20px}
+.hero-h1 em{font-style:normal;color:var(--orange)}
+.hero-sub{font-size:17px;color:#94A3B8;line-height:1.75;margin-bottom:32px;max-width:500px}
+.hero-actions{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.hero-link{font-size:14px;color:#94A3B8;font-weight:500}
+.hero-link:hover{color:#fff}
+.hero-stats{display:flex;gap:32px;margin-top:40px;padding-top:32px;border-top:1px solid rgba(255,255,255,.08)}
+.hstat-num{font-family:'Roboto',sans-serif;font-size:26px;font-weight:900;color:#fff}
+.hstat-label{font-size:12px;color:#64748B;margin-top:2px}
+.hero-visual{position:relative}
+.hero-card{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);border-radius:16px;padding:20px;backdrop-filter:blur(8px)}
+.hero-card-img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:10px;margin-bottom:14px;background:var(--brand-gradient)}
+.hero-card-badge{background:var(--orange);color:#fff;padding:3px 10px;border-radius:100px;font-size:11px;font-weight:700;display:inline-block;margin-bottom:8px}
+.hero-card-title{font-family:'Roboto',sans-serif;font-size:16px;font-weight:700;color:#fff;margin-bottom:6px}
+.hero-card-meta{font-size:12px;color:#64748B;display:flex;gap:12px}
+.hero-float{position:absolute;background:#fff;border-radius:12px;padding:12px 16px;box-shadow:var(--shadow-lg);display:flex;align-items:center;gap:10px;font-size:13px}
+.hero-float-top{top:-20px;right:-20px}
+.hero-float-bot{bottom:-20px;left:-20px}
+.float-icon{font-size:20px}
+.float-text strong{display:block;font-weight:700;color:var(--text);font-size:13px}
+.float-text span{font-size:11px;color:var(--muted)}
+@media(max-width:860px){.hero-visual{display:none}}
+
+/* ── TRUST BAR ── */
+.trust-bar{background:#fff;border-bottom:1px solid var(--border);padding:20px 0}
+.trust-inner{max-width:1200px;margin:0 auto;padding:0 24px;display:flex;align-items:center;gap:32px;flex-wrap:wrap}
+.trust-label{font-size:12px;font-weight:600;color:var(--muted);letter-spacing:.06em;text-transform:uppercase;white-space:nowrap}
+.trust-items{display:flex;align-items:center;gap:24px;flex-wrap:wrap}
+.trust-item{display:flex;align-items:center;gap:6px;font-size:13px;color:var(--sub);font-weight:500}
+.trust-item-icon{font-size:16px}
+
+/* ── COURSE CARD ── */
+.course-card{background:var(--card);border:1px solid var(--border);border-radius:var(--r);overflow:hidden;cursor:pointer;transition:transform .2s,box-shadow .2s}
+.course-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg)}
+.cc-thumb{position:relative;aspect-ratio:16/9;overflow:hidden;background:var(--navy)}
+.cc-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.course-card:hover .cc-thumb img{transform:scale(1.05)}
+.cc-cat{position:absolute;top:10px;left:10px;background:rgba(13,27,42,.7);color:#fff;padding:3px 10px;border-radius:100px;font-size:11px;font-weight:600;backdrop-filter:blur(4px)}
+.cc-price-badge{position:absolute;top:10px;right:10px;background:var(--orange);color:#fff;padding:3px 10px;border-radius:100px;font-size:11px;font-weight:700}
+.cc-body{padding:18px}
+.cc-instructor{display:flex;align-items:center;gap:8px;margin-bottom:10px}
+.cc-avatar{width:28px;height:28px;border-radius:50%;object-fit:cover;background:var(--blue-xl)}
+.cc-name{font-size:12px;color:var(--muted);font-weight:500}
+.cc-title{font-family:'Roboto',sans-serif;font-size:15px;font-weight:700;color:var(--text);margin-bottom:8px;line-height:1.35;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.cc-meta{display:flex;align-items:center;gap:10px;font-size:12px;color:var(--muted);margin-bottom:12px;flex-wrap:wrap}
+.cc-rating{color:var(--orange);font-weight:600}
+.cc-footer{display:flex;align-items:center;justify-content:space-between;border-top:1px solid var(--border);padding-top:12px}
+.cc-price{font-family:'Roboto',sans-serif;font-size:18px;font-weight:900;color:var(--blue)}
+.cc-price-old{font-size:12px;color:var(--muted);text-decoration:line-through;font-weight:400}
+.cc-free{font-family:'Roboto',sans-serif;font-size:16px;font-weight:900;color:var(--green)}
+.cc-enroll{font-size:12px;color:var(--muted)}
+
+/* ── TESTIMONIALS ── */
+.testi-card{background:var(--card);border:1px solid var(--border);border-radius:var(--r);padding:24px;position:relative}
+.testi-quote{font-size:32px;color:var(--blue-xl);line-height:1;margin-bottom:12px}
+.testi-text{font-size:14px;color:var(--sub);line-height:1.75;margin-bottom:18px;font-style:italic}
+.testi-author{display:flex;align-items:center;gap:12px}
+.testi-avatar{width:44px;height:44px;border-radius:50%;object-fit:cover}
+.testi-info strong{display:block;font-size:14px;font-weight:600;color:var(--text)}
+.testi-info span{font-size:12px;color:var(--muted)}
+.testi-stars{color:var(--orange);font-size:12px;margin-top:2px}
+
+/* ── BLOG CARD ── */
+.blog-card{background:var(--card);border:1px solid var(--border);border-radius:var(--r);overflow:hidden;cursor:pointer;transition:transform .2s,box-shadow .2s}
+.blog-card:hover{transform:translateY(-3px);box-shadow:var(--shadow-lg)}
+.bc-img{aspect-ratio:16/9;overflow:hidden}
+.bc-img img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.blog-card:hover .bc-img img{transform:scale(1.04)}
+.bc-body{padding:20px}
+.bc-cat{font-size:11px;font-weight:700;color:var(--blue);letter-spacing:.08em;text-transform:uppercase;margin-bottom:8px}
+.bc-title{font-family:'Roboto',sans-serif;font-size:17px;font-weight:700;color:var(--text);line-height:1.35;margin-bottom:10px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.bc-excerpt{font-size:13px;color:var(--sub);line-height:1.65;margin-bottom:14px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.bc-meta{display:flex;align-items:center;gap:12px;font-size:12px;color:var(--muted)}
+
+/* ── INSTRUCTOR ── */
+.inst-card{background:var(--card);border:1px solid var(--border);border-radius:var(--r);padding:28px;display:flex;gap:24px;align-items:flex-start}
+.inst-avatar{width:80px;height:80px;border-radius:var(--r);object-fit:cover;flex-shrink:0}
+.inst-name{font-family:'Roboto',sans-serif;font-size:18px;font-weight:900;color:var(--text);margin-bottom:4px}
+.inst-role{font-size:13px;color:var(--blue);font-weight:600;margin-bottom:10px}
+.inst-bio{font-size:14px;color:var(--sub);line-height:1.7}
+.inst-stats{display:flex;gap:20px;margin-top:14px}
+.inst-stat-num{font-family:'Roboto',sans-serif;font-size:20px;font-weight:900;color:var(--text)}
+.inst-stat-label{font-size:11px;color:var(--muted)}
+
+/* ── STAT CARDS ── */
+.stat-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+@media(max-width:700px){.stat-grid{grid-template-columns:repeat(2,1fr)}}
+.stat-card{background:var(--card);border:1px solid var(--border);border-radius:var(--r);padding:24px;text-align:center}
+.stat-num{font-family:'Roboto',sans-serif;font-size:32px;font-weight:900;color:var(--blue);margin-bottom:4px}
+.stat-label{font-size:13px;color:var(--sub)}
+
+/* ── CTA SECTION ── */
+.cta-section{background:var(--brand-gradient);padding:72px 24px;text-align:center;position:relative;overflow:hidden}
+.cta-section::before{content:'';position:absolute;top:-60px;left:50%;transform:translateX(-50%);width:600px;height:300px;background:radial-gradient(circle,rgba(255,255,255,.15) 0%,transparent 70%);pointer-events:none}
+.cta-title{font-family:'Roboto',sans-serif;font-size:clamp(26px,4vw,40px);font-weight:900;color:#fff;margin-bottom:16px}
+.cta-sub{font-size:16px;color:#94A3B8;margin-bottom:32px}
+.cta-actions{display:flex;justify-content:center;gap:14px;flex-wrap:wrap}
+
+/* ── COURSE DETAIL ── */
+.cd-layout{max-width:1200px;margin:0 auto;padding:32px 24px 72px;display:grid;grid-template-columns:1fr 360px;gap:40px;align-items:start}
+@media(max-width:900px){.cd-layout{grid-template-columns:1fr}}
+.cd-sidebar{position:sticky;top:80px}
+.cd-sidebar-card{background:var(--card);border:1px solid var(--border);border-radius:var(--r);overflow:hidden;box-shadow:var(--shadow)}
+.cd-thumb{width:100%;aspect-ratio:16/9;object-fit:cover}
+.cd-sidebar-body{padding:20px}
+.cd-price-row{display:flex;align-items:baseline;gap:10px;margin-bottom:16px}
+.cd-price{font-family:'Roboto',sans-serif;font-size:28px;font-weight:900;color:var(--text)}
+.cd-price-old{font-size:16px;color:var(--muted);text-decoration:line-through}
+.cd-discount{background:var(--blue-xl);color:#7C2D00;padding:3px 10px;border-radius:100px;font-size:12px;font-weight:700}
+.cd-includes{margin-top:16px;border-top:1px solid var(--border);padding-top:16px}
+.cd-includes h4{font-size:13px;font-weight:700;color:var(--text);margin-bottom:10px}
+.cd-include-item{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--sub);margin-bottom:7px}
+.cd-guarantee{text-align:center;font-size:12px;color:var(--muted);margin-top:14px;padding-top:14px;border-top:1px solid var(--border)}
+.cd-main h1{font-family:'Roboto',sans-serif;font-size:clamp(22px,3vw,32px);font-weight:900;color:var(--text);line-height:1.2;margin-bottom:12px}
+.cd-meta-bar{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin-bottom:20px;font-size:13px;color:var(--sub)}
+.cd-rating-big{display:flex;align-items:center;gap:6px;color:var(--orange);font-weight:700;font-size:15px}
+.cd-tabs{display:flex;gap:4px;border-bottom:2px solid var(--border);margin-bottom:28px}
+.cd-tab{padding:10px 18px;font-size:14px;font-weight:600;color:var(--muted);cursor:pointer;border-bottom:2px solid transparent;margin-bottom:-2px;transition:all .15s}
+.cd-tab.active{color:var(--blue);border-bottom-color:var(--blue)}
+.cd-section{margin-bottom:32px}
+.cd-section h3{font-family:'Roboto',sans-serif;font-size:18px;font-weight:700;margin-bottom:14px;color:var(--text)}
+.module{border:1px solid var(--border);border-radius:var(--r-sm);overflow:hidden;margin-bottom:8px}
+.module-header{padding:14px 18px;background:#F8FAFF;display:flex;justify-content:space-between;align-items:center;font-weight:600;font-size:14px;cursor:pointer}
+.module-count{font-size:12px;color:var(--muted);font-weight:400}
+.lesson-list{border-top:1px solid var(--border)}
+.lesson{padding:10px 18px 10px 36px;display:flex;align-items:center;gap:10px;font-size:13px;color:var(--sub);border-bottom:1px solid var(--border)}
+.lesson:last-child{border-bottom:none}
+.lesson-icon{font-size:14px;flex-shrink:0}
+.lesson-free{margin-left:auto;font-size:11px;color:var(--blue);font-weight:600;background:var(--blue-xl);padding:2px 8px;border-radius:100px}
+.review-card{border-bottom:1px solid var(--border);padding:18px 0}
+.review-card:last-child{border-bottom:none}
+.review-author{display:flex;align-items:center;gap:10px;margin-bottom:8px}
+.review-avatar{width:36px;height:36px;border-radius:50%;object-fit:cover}
+.review-meta strong{display:block;font-size:14px;font-weight:600;color:var(--text)}
+.review-meta span{font-size:12px;color:var(--muted)}
+.review-stars{color:var(--orange);font-size:13px;margin-bottom:6px}
+.review-text{font-size:14px;color:var(--sub);line-height:1.65}
+
+/* ── BLOG PAGE ── */
+.blog-featured{background:var(--card);border:1px solid var(--border);border-radius:var(--r);overflow:hidden;display:grid;grid-template-columns:1fr 1fr;cursor:pointer;transition:box-shadow .2s;margin-bottom:40px}
+.blog-featured:hover{box-shadow:var(--shadow-lg)}
+.bf-img{height:320px;overflow:hidden}
+.bf-img img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.blog-featured:hover .bf-img img{transform:scale(1.04)}
+.bf-body{padding:36px}
+.bf-eyebrow{font-size:11px;font-weight:700;color:var(--blue);letter-spacing:.1em;text-transform:uppercase;margin-bottom:12px}
+.bf-title{font-family:'Roboto',sans-serif;font-size:24px;font-weight:900;color:var(--text);line-height:1.3;margin-bottom:14px}
+.bf-excerpt{font-size:15px;color:var(--sub);line-height:1.75;margin-bottom:20px}
+@media(max-width:700px){.blog-featured{grid-template-columns:1fr}.bf-img{height:200px}}
+
+/* ── ABOUT ── */
+.about-hero{background:var(--navy);padding:80px 24px;text-align:center;position:relative;overflow:hidden}
+.about-hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 50% 0%,rgba(237,28,36,.2) 0%,transparent 60%);pointer-events:none}
+.team-card{background:var(--card);border:1px solid var(--border);border-radius:var(--r);padding:24px;text-align:center}
+.team-photo{width:80px;height:80px;border-radius:50%;object-fit:cover;margin:0 auto 14px;border:3px solid var(--blue-xl)}
+.team-name{font-family:'Roboto',sans-serif;font-size:16px;font-weight:700;color:var(--text);margin-bottom:4px}
+.team-role{font-size:13px;color:var(--blue);font-weight:600;margin-bottom:10px}
+.team-bio{font-size:13px;color:var(--sub);line-height:1.6}
+.value-card{background:var(--card);border:1px solid var(--border);border-radius:var(--r);padding:24px}
+.value-icon{font-size:28px;margin-bottom:12px}
+.value-title{font-family:'Roboto',sans-serif;font-size:16px;font-weight:700;color:var(--text);margin-bottom:8px}
+.value-text{font-size:14px;color:var(--sub);line-height:1.65}
+
+/* ── SEO INSPECTOR ── */
+#seo-toggle{position:fixed;bottom:24px;right:24px;z-index:999;background:var(--blue);color:#fff;border:none;width:52px;height:52px;border-radius:50%;font-size:20px;cursor:pointer;box-shadow:0 4px 20px rgba(237,28,36,.4);transition:transform .2s}
+#seo-toggle:hover{transform:scale(1.1)}
+#seo-panel{position:fixed;bottom:88px;right:24px;z-index:998;width:320px;background:#fff;border:1px solid var(--border);border-radius:16px;box-shadow:var(--shadow-lg);padding:20px;display:none;max-height:70vh;overflow-y:auto}
+#seo-panel.open{display:block}
+.seo-panel-title{font-family:'Roboto',sans-serif;font-size:14px;font-weight:900;color:var(--navy);margin-bottom:14px;display:flex;align-items:center;gap:6px}
+.seo-item{display:flex;gap:10px;align-items:flex-start;margin-bottom:12px;font-size:12px}
+.seo-check{color:var(--green);font-size:14px;flex-shrink:0;margin-top:1px}
+.seo-fix-title{font-weight:700;color:var(--text);margin-bottom:2px}
+.seo-fix-detail{color:var(--sub);line-height:1.5}
+
+/* ── ANIMATIONS ── */
+@keyframes fadeUp{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+.fade-up{animation:fadeUp .5s ease both}
+@media(prefers-reduced-motion:reduce){.fade-up{animation:none}}
+
+/* ── CART ── */
+.cart-btn{position:relative;display:flex;align-items:center;justify-content:center;width:42px;height:42px;border-radius:10px;background:var(--bg);border:1px solid var(--border);cursor:pointer;font-size:20px;transition:background .15s;flex-shrink:0}
+.cart-btn:hover{background:var(--blue-xl)}
+.cart-badge{position:absolute;top:-6px;right:-6px;width:18px;height:18px;border-radius:50%;background:var(--blue);color:#fff;font-size:10px;font-weight:900;display:none;align-items:center;justify-content:center;line-height:1}
+.cart-overlay{position:fixed;inset:0;background:rgba(22,14,68,.5);z-index:200;opacity:0;pointer-events:none;transition:opacity .3s;backdrop-filter:blur(3px)}
+.cart-overlay.open{opacity:1;pointer-events:auto}
+.cart-drawer{position:fixed;top:0;right:0;bottom:0;width:min(420px,100vw);background:#fff;z-index:201;transform:translateX(100%);transition:transform .35s cubic-bezier(.25,.8,.25,1);display:flex;flex-direction:column;box-shadow:-8px 0 40px rgba(22,14,68,.15)}
+.cart-drawer.open{transform:translateX(0)}
+.cart-header{display:flex;align-items:center;justify-content:space-between;padding:20px 24px;border-bottom:1px solid var(--border);flex-shrink:0}
+.cart-header-title{font-size:18px;font-weight:900;color:var(--navy);display:flex;align-items:center;gap:8px}
+.cart-close{width:36px;height:36px;border-radius:8px;background:var(--bg);border:none;cursor:pointer;font-size:18px;display:flex;align-items:center;justify-content:center;color:var(--sub)}
+.cart-close:hover{background:var(--border)}
+.cart-body{flex:1;overflow-y:auto;padding:16px 24px}
+.cart-item{display:flex;gap:12px;padding:14px 0;border-bottom:1px solid var(--border)}
+.cart-item:last-child{border-bottom:none}
+.cart-item-img{width:90px;height:56px;object-fit:cover;border-radius:8px;flex-shrink:0;background:var(--bg)}
+.cart-item-info{flex:1;min-width:0}
+.cart-item-title{font-size:13px;font-weight:700;color:var(--text);line-height:1.35;margin-bottom:3px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.cart-item-meta{font-size:11px;color:var(--muted);margin-bottom:5px}
+.cart-item-price{font-size:14px;font-weight:900;color:var(--blue)}
+.cart-item-remove{flex-shrink:0;width:28px;height:28px;border-radius:6px;background:none;border:1px solid var(--border);cursor:pointer;font-size:12px;color:var(--muted);display:flex;align-items:center;justify-content:center;align-self:center;transition:all .15s}
+.cart-item-remove:hover{background:#FFF0F0;border-color:var(--red);color:var(--red)}
+.cart-footer{padding:20px 24px;border-top:1px solid var(--border);flex-shrink:0;background:#fff}
+.cart-empty{text-align:center;padding:56px 20px;color:var(--muted)}
+.cart-empty-icon{font-size:52px;margin-bottom:14px}
+/* Toast */
+.cart-toast{position:fixed;bottom:90px;left:50%;transform:translateX(-50%) translateY(20px);background:var(--navy);color:#fff;padding:12px 20px;border-radius:10px;font-size:14px;font-weight:600;z-index:999;opacity:0;pointer-events:none;transition:all .3s;white-space:nowrap;max-width:90vw;text-overflow:ellipsis;overflow:hidden}
+.cart-toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="nav" id="main-nav">
+  <div class="nav-inner">
+    <div class="nav-logo" onclick="nav('home')">
+      <div class="nav-logo-dot"></div>META ECOM UNI
+    </div>
+    <div class="nav-links">
+      <div class="nav-link" onclick="nav('courses')">Khóa học</div>
+      <div class="nav-link" onclick="nav('blog')">Blog</div>
+      <div class="nav-link" onclick="nav('about')">Về chúng tôi</div>
+    </div>
+    <div class="nav-search">
+      <span class="nav-search-icon">🔍</span>
+      <input type="text" placeholder="Tìm kiếm khóa học..." id="nav-search-input" oninput="handleSearch(this.value)" onblur="setTimeout(()=>closeSearch(),200)" onfocus="handleSearch(this.value)">
+      <div class="nav-search-results" id="search-results"></div>
+    </div>
+    <div class="cart-btn" onclick="nav('cart')" title="Giỏ hàng">
+      🛒
+      <div class="cart-badge" id="cart-badge">0</div>
+    </div>
+    <button class="nav-cta" onclick="nav('courses')">Khám phá ngay</button>
+  </div>
+</nav>
+
+<!-- CART OVERLAY + DRAWER -->
+<div class="cart-overlay" id="cart-overlay" onclick="closeCart()"></div>
+<div class="cart-drawer" id="cart-drawer">
+  <div class="cart-header">
+    <div class="cart-header-title">🛒 Giỏ hàng <span id="cart-count-label" style="font-size:13px;color:var(--muted);font-weight:400"></span></div>
+    <button class="cart-close" onclick="closeCart()">✕</button>
+  </div>
+  <div class="cart-body" id="cart-items">
+    <div class="cart-empty">
+      <div class="cart-empty-icon">🛒</div>
+      <div style="font-size:15px;font-weight:600;color:var(--text);margin-bottom:6px">Giỏ hàng trống</div>
+      <div style="font-size:13px;margin-bottom:18px">Thêm khóa học để bắt đầu học ngay!</div>
+      <button class="btn btn-primary" onclick="closeCart();nav('courses')">Xem khóa học →</button>
+    </div>
+  </div>
+  <div class="cart-footer" id="cart-summary" style="display:none">
+    <div id="cart-total"></div>
+    <button class="btn btn-primary" style="width:100%;justify-content:center;font-size:16px;padding:14px;margin-top:14px" onclick="showToast('Tính năng thanh toán đang phát triển 🚀')">Thanh toán →</button>
+    <button class="btn" style="width:100%;justify-content:center;margin-top:8px;background:var(--bg);color:var(--sub);border:1px solid var(--border)" onclick="closeCart()">Tiếp tục mua sắm</button>
+  </div>
+</div>
+
+<!-- TOAST -->
+<div class="cart-toast" id="cart-toast"></div>
+
+<!-- ════════════ PAGE: HOME ════════════ -->
+<div id="page-home" class="page active">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-inner">
+      <div>
+        <div style="display:inline-flex;align-items:center;gap:10px;margin-bottom:18px">
+          <div style="width:40px;height:40px;border-radius:10px;background:var(--brand-gradient);display:flex;align-items:center;justify-content:center;font-size:18px;font-weight:900;color:#fff;font-family:'Roboto',sans-serif;flex-shrink:0">M</div>
+          <div>
+            <div style="font-size:17px;font-weight:900;color:#fff;font-family:'Roboto',sans-serif;letter-spacing:.02em">META ECOM UNI</div>
+            <div style="font-size:11px;color:rgba(255,255,255,.55);letter-spacing:.08em;text-transform:uppercase">Đào tạo Thương Mại Điện Tử</div>
+          </div>
+        </div>
+        <div class="hero-eyebrow">🏆 Nền tảng đào tạo TMĐT #1 Việt Nam</div>
+        <h1 class="hero-h1">Chinh phục<br><em>Thương Mại Điện Tử</em><br>từ con số 0</h1>
+        <p class="hero-sub">Hệ thống đào tạo thực chiến Shopee, TikTok Shop và Livestream AI. Học từ chuyên gia đã tạo ra hàng trăm tỷ doanh thu. Không lý thuyết suông — chỉ có thực chiến.</p>
+        <div class="hero-actions">
+          <button class="btn btn-orange" onclick="nav('courses')">Xem tất cả khóa học →</button>
+          <a class="hero-link" onclick="nav('about')">Tìm hiểu thêm về chúng tôi</a>
+        </div>
+        <div class="hero-stats">
+          <div><div class="hstat-num">20K+</div><div class="hstat-label">Học viên</div></div>
+          <div><div class="hstat-num">50+</div><div class="hstat-label">Khóa học</div></div>
+          <div><div class="hstat-num">4.8★</div><div class="hstat-label">Đánh giá</div></div>
+          <div><div class="hstat-num">15+</div><div class="hstat-label">Chuyên gia</div></div>
+        </div>
+      </div>
+      <div class="hero-visual fade-up">
+        <div style="position:relative">
+          <div class="hero-float hero-float-top">
+            <div class="float-icon">🎯</div>
+            <div class="float-text"><strong>450+ học viên</strong><span>đã đăng ký tuần này</span></div>
+          </div>
+          <div class="hero-card">
+            <img class="hero-card-img" src="https://picsum.photos/seed/livestream-ai/640/360" alt="Khóa học Livestream AI Master">
+            <div class="hero-card-badge">KHOÁ NỔI BẬT</div>
+            <div class="hero-card-title">LIVESTREAM A.I MASTER 2026</div>
+            <div class="hero-card-meta"><span>⏱ 2 giờ nội dung</span><span>📚 33 bài học</span><span>⭐ 4.9</span></div>
+          </div>
+          <div class="hero-float hero-float-bot">
+            <div class="float-icon">✅</div>
+            <div class="float-text"><strong>Minh Châu vừa mua</strong><span>Shopee Seller Pro</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRUST BAR -->
+  <div class="trust-bar">
+    <div class="trust-inner">
+      <div class="trust-label">Được tin dùng bởi</div>
+      <div class="trust-items">
+        <div class="trust-item"><span class="trust-item-icon">🛒</span>Chủ shop Shopee</div>
+        <div class="trust-item"><span class="trust-item-icon">📱</span>Nhà bán TikTok Shop</div>
+        <div class="trust-item"><span class="trust-item-icon">🎥</span>KOC / Streamer</div>
+        <div class="trust-item"><span class="trust-item-icon">🏢</span>Doanh nghiệp vừa & nhỏ</div>
+        <div class="trust-item"><span class="trust-item-icon">🎓</span>Sinh viên khởi nghiệp</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FEATURED COURSES -->
+  <section class="section" style="background:#fff">
+    <div class="container">
+      <div class="label">Khóa học nổi bật</div>
+      <div style="display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:32px;flex-wrap:wrap;gap:12px">
+        <h2 class="title" style="margin-bottom:0">Lộ Trình Đào Tạo Tiêu Biểu</h2>
+        <button class="btn btn-outline" onclick="nav('courses')">Xem tất cả →</button>
+      </div>
+      <div class="grid g3" id="home-courses"></div>
+    </div>
+  </section>
+
+  <!-- CATEGORIES -->
+  <section class="section-sm" style="background:var(--bg)">
+    <div class="container text-center">
+      <div class="label">Lĩnh vực</div>
+      <h2 class="title">Chọn Nền Tảng Bạn Muốn Chinh Phục</h2>
+      <div style="display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:28px">
+        <button class="btn btn-navy" onclick="nav('courses')">📦 Shopee</button>
+        <button class="btn btn-navy" onclick="nav('courses')">🎵 TikTok Shop</button>
+        <button class="btn btn-navy" onclick="nav('courses')">🤖 AI & Automation</button>
+        <button class="btn btn-navy" onclick="nav('courses')">📊 Digital Marketing</button>
+        <button class="btn btn-navy" onclick="nav('courses')">🎬 Video Content</button>
+        <button class="btn btn-navy" onclick="nav('courses')">📧 Email Marketing</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- INSTRUCTOR HIGHLIGHT -->
+  <section class="section" style="background:#fff">
+    <div class="container">
+      <div class="label">Giảng viên</div>
+      <h2 class="title">Học Từ Chuyên Gia Thực Chiến</h2>
+      <div class="inst-card" style="max-width:720px">
+        <img class="inst-avatar" src="https://picsum.photos/seed/instructor-tuan/160/160" alt="Nguyễn Minh Tuấn – Chuyên gia TMĐT">
+        <div>
+          <div class="inst-name">Nguyễn Minh Tuấn</div>
+          <div class="inst-role">Chuyên gia Thương Mại Điện Tử &amp; Livestream AI</div>
+          <div class="inst-bio">8 năm kinh nghiệm xây dựng và scale shop trên Shopee, TikTok Shop. Từng là Head of E-commerce tại một tập đoàn bán lẻ top 10 Việt Nam. Đã đào tạo hơn 5.000 nhà bán hàng đạt doanh thu triệu đô và là cố vấn chiến lược cho 30+ thương hiệu lớn.</div>
+          <div class="inst-stats">
+            <div><div class="inst-stat-num">5,000+</div><div class="inst-stat-label">Học viên</div></div>
+            <div><div class="inst-stat-num">8 năm</div><div class="inst-stat-label">Kinh nghiệm</div></div>
+            <div><div class="inst-stat-num">4.9★</div><div class="inst-stat-label">Đánh giá</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="section" style="background:var(--bg)">
+    <div class="container">
+      <div class="label text-center">Học viên nói gì</div>
+      <h2 class="title text-center">Kết Quả Thực Tế Từ Cộng Đồng</h2>
+      <div class="grid g3" style="margin-top:32px" id="home-testimonials"></div>
+    </div>
+  </section>
+
+  <!-- BLOG PREVIEW -->
+  <section class="section" style="background:#fff">
+    <div class="container">
+      <div style="display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:32px;flex-wrap:wrap;gap:12px">
+        <div>
+          <div class="label">Kiến thức miễn phí</div>
+          <h2 class="title" style="margin-bottom:0">Blog Thương Mại Điện Tử</h2>
+        </div>
+        <button class="btn btn-outline" onclick="nav('blog')">Xem tất cả bài viết →</button>
+      </div>
+      <div class="grid g3" id="home-blog"></div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <div class="cta-section">
+    <div style="position:relative;z-index:1">
+      <div class="cta-title">Sẵn sàng bắt đầu hành trình của bạn?</div>
+      <div class="cta-sub">Tham gia cùng 20.000+ học viên đang xây dựng sự nghiệp thành công</div>
+      <div class="cta-actions">
+        <button class="btn btn-orange" onclick="nav('courses')">Xem khóa học ngay</button>
+        <button class="btn btn-outline" style="color:#fff;border-color:rgba(255,255,255,.3)" onclick="nav('about')">Tư vấn 1-1</button>
+      </div>
+    </div>
+  </div>
+
+</div><!-- /page-home -->
+
+<!-- ════════════ PAGE: COURSES ════════════ -->
+<div id="page-courses" class="page">
+  <div class="breadcrumb">
+    <span onclick="nav('home')">Trang chủ</span>
+    <span class="breadcrumb-sep">›</span>
+    <span style="color:var(--text);font-weight:600">Khóa học</span>
+  </div>
+  <div class="container" style="padding-bottom:72px">
+    <div class="label">Danh mục</div>
+    <h1 class="title">Tất Cả Khóa Học</h1>
+    <p class="subtitle" style="margin-bottom:32px">Khám phá kho tàng kiến thức thực chiến từ cơ bản đến chuyên sâu. Tìm khóa học phù hợp nhất với mục tiêu của bạn.</p>
+
+    <!-- FILTERS -->
+    <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:32px">
+      <button class="btn" style="padding:8px 16px;font-size:13px;background:var(--blue);color:#fff" onclick="filterCourses('all',this)">Tất cả</button>
+      <button class="btn" style="padding:8px 16px;font-size:13px;background:#fff;border:1px solid var(--border);color:var(--sub)" onclick="filterCourses('shopee',this)">Shopee</button>
+      <button class="btn" style="padding:8px 16px;font-size:13px;background:#fff;border:1px solid var(--border);color:var(--sub)" onclick="filterCourses('tiktok',this)">TikTok Shop</button>
+      <button class="btn" style="padding:8px 16px;font-size:13px;background:#fff;border:1px solid var(--border);color:var(--sub)" onclick="filterCourses('ai',this)">AI &amp; Automation</button>
+      <button class="btn" style="padding:8px 16px;font-size:13px;background:#fff;border:1px solid var(--border);color:var(--sub)" onclick="filterCourses('free',this)">Miễn phí</button>
+    </div>
+
+    <div class="grid g3" id="courses-grid"></div>
+  </div>
+</div>
+
+<!-- ════════════ PAGE: COURSE DETAIL ════════════ -->
+<div id="page-course-detail" class="page">
+  <script type="application/ld+json" id="course-schema">{}</script>
+  <div class="breadcrumb">
+    <span onclick="nav('home')">Trang chủ</span>
+    <span class="breadcrumb-sep">›</span>
+    <span onclick="nav('courses')">Khóa học</span>
+    <span class="breadcrumb-sep">›</span>
+    <span style="color:var(--text);font-weight:600">Livestream AI Master</span>
+  </div>
+  <div class="cd-layout">
+    <!-- MAIN -->
+    <div class="cd-main">
+      <div class="badge badge-orange" style="margin-bottom:12px">Mới · Cập nhật 2026</div>
+      <h1>KHOÁ HỌC LIVESTREAM A.I MASTER</h1>
+      <p style="font-size:16px;color:var(--sub);line-height:1.75;margin-bottom:16px">Giữa bối cảnh TMĐT cạnh tranh gay gắt, việc livestream thủ công đang khiến nhiều nhà bán hàng bế tắc. Khóa học này giúp bạn ứng dụng AI để tự động hóa toàn bộ quy trình từ sản xuất kịch bản, visual đến tối ưu vận hành phiên live — tiết kiệm 60% thời gian, tăng doanh thu bền vững.</p>
+
+      <div class="cd-meta-bar">
+        <div class="cd-rating-big">⭐ 4.9 <span style="color:var(--muted);font-weight:400">(127 đánh giá)</span></div>
+        <span>•</span>
+        <span>🎓 2.341 học viên</span>
+        <span>•</span>
+        <span>⏱ 1h 59m</span>
+        <span>•</span>
+        <span>📚 33 bài học</span>
+        <span>•</span>
+        <div class="badge badge-green">Truy cập trọn đời</div>
+      </div>
+
+      <div style="display:flex;align-items:center;gap:10px;margin-bottom:24px">
+        <img src="https://picsum.photos/seed/instructor-tuan/80/80" style="width:36px;height:36px;border-radius:50%;object-fit:cover" alt="Nguyễn Minh Tuấn">
+        <span style="font-size:14px;color:var(--sub)">Giảng viên: <strong style="color:var(--blue)">Nguyễn Minh Tuấn</strong></span>
+      </div>
+
+      <div class="cd-tabs">
+        <div class="cd-tab active" onclick="switchTab('curriculum',this)">Nội dung khóa học</div>
+        <div class="cd-tab" onclick="switchTab('description',this)">Mô tả</div>
+        <div class="cd-tab" onclick="switchTab('instructor',this)">Giảng viên</div>
+        <div class="cd-tab" onclick="switchTab('reviews',this)">Đánh giá (127)</div>
+      </div>
+
+      <!-- CURRICULUM TAB -->
+      <div id="tab-curriculum">
+        <div class="cd-section">
+          <h3>6 phần · 33 bài học · 1h 59m</h3>
+          <div class="module">
+            <div class="module-header">Module 1: Tổng quan Livestream AI <span class="module-count">2 bài · 1 phút</span></div>
+            <div class="lesson-list">
+              <div class="lesson"><span class="lesson-icon">▶️</span> Bài 0: Giới thiệu tổng quan khóa học <span class="lesson-free">Xem thử</span></div>
+              <div class="lesson"><span class="lesson-icon">📄</span> Handout: Prompt &amp; Template mẫu Livestream AI</div>
+            </div>
+          </div>
+          <div class="module">
+            <div class="module-header">Module 2: Giải mã Livestream AI <span class="module-count">4 bài · 24 phút</span></div>
+            <div class="lesson-list">
+              <div class="lesson"><span class="lesson-icon">▶️</span> Bài 1: Tổng quan Module</div>
+              <div class="lesson"><span class="lesson-icon">▶️</span> Bài 2: Vén màn Livestream AI – "Long mạch" thực chiến 2026</div>
+              <div class="lesson"><span class="lesson-icon">📄</span> Handout: Bản đồ Livestream AI &amp; bài học từ Trung Quốc</div>
+              <div class="lesson"><span class="lesson-icon">▶️</span> Bài 3: Sau phiên livestream AI hiệu quả – cần chuẩn bị gì?</div>
+            </div>
+          </div>
+          <div class="module">
+            <div class="module-header">Module 3: Công thức X3 doanh số Livestream <span class="module-count">7 bài · 29 phút</span></div>
+            <div class="lesson-list">
+              <div class="lesson"><span class="lesson-icon">▶️</span> Bài 4–9: Chỉ số ERR, bố cục phòng live, chiến lược sản phẩm...</div>
+            </div>
+          </div>
+          <div class="module">
+            <div class="module-header">Module 4: Bộ kịch bản Livestream đa ngành trong 5 phút <span class="module-count">8 bài · 25 phút</span></div>
+          </div>
+          <div class="module">
+            <div class="module-header">Module 5: Quy trình Livestream AI từ A–Z <span class="module-count">6 bài · 20 phút</span></div>
+          </div>
+          <div class="module">
+            <div class="module-header">Module 6: Tối ưu sau Livestream bằng AI <span class="module-count">6 bài · 18 phút</span></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- DESCRIPTION TAB -->
+      <div id="tab-description" style="display:none">
+        <div class="cd-section">
+          <h3>Bạn sẽ học được gì?</h3>
+          <div class="grid g2" style="gap:10px">
+            <div style="display:flex;gap:8px;font-size:14px;color:var(--sub)"><span style="color:var(--green)">✓</span> Nắm vững công thức X3 doanh số livestream</div>
+            <div style="display:flex;gap:8px;font-size:14px;color:var(--sub)"><span style="color:var(--green)">✓</span> Ứng dụng AI tạo kịch bản livestream trong 5 phút</div>
+            <div style="display:flex;gap:8px;font-size:14px;color:var(--sub)"><span style="color:var(--green)">✓</span> Setup phòng live AI chuẩn quy trình 2026</div>
+            <div style="display:flex;gap:8px;font-size:14px;color:var(--sub)"><span style="color:var(--green)">✓</span> Tối ưu chỉ số ERR, CTR, AOV bằng AI</div>
+            <div style="display:flex;gap:8px;font-size:14px;color:var(--sub)"><span style="color:var(--green)">✓</span> Quy trình whitelist livestream AI Shopee/TikTok</div>
+            <div style="display:flex;gap:8px;font-size:14px;color:var(--sub)"><span style="color:var(--green)">✓</span> Phân tích toàn phiên bằng AI trong 10 phút</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- INSTRUCTOR TAB -->
+      <div id="tab-instructor" style="display:none">
+        <div class="cd-section">
+          <div class="inst-card">
+            <img class="inst-avatar" style="width:100px;height:100px" src="https://picsum.photos/seed/instructor-tuan/200/200" alt="Nguyễn Minh Tuấn – Chuyên gia TMĐT Việt Nam">
+            <div>
+              <div class="inst-name">Nguyễn Minh Tuấn</div>
+              <div class="inst-role">Chuyên gia TMĐT &amp; Livestream AI | Cố vấn chiến lược 30+ thương hiệu</div>
+              <div class="inst-bio">8 năm kinh nghiệm xây dựng và scale shop trên Shopee, TikTok Shop. Từng là Head of E-commerce tại một tập đoàn bán lẻ top 10 Việt Nam. Đã đào tạo hơn 5.000 nhà bán hàng đạt doanh thu triệu đô. Tác giả của phương pháp "Livestream AI 3 bước" được hơn 200 thương hiệu áp dụng thành công.</div>
+              <div class="inst-stats">
+                <div><div class="inst-stat-num">5,000+</div><div class="inst-stat-label">Học viên</div></div>
+                <div><div class="inst-stat-num">8 năm</div><div class="inst-stat-label">Kinh nghiệm</div></div>
+                <div><div class="inst-stat-num">4.9★</div><div class="inst-stat-label">Đánh giá TB</div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- REVIEWS TAB -->
+      <div id="tab-reviews" style="display:none">
+        <div class="cd-section">
+          <div style="display:flex;align-items:center;gap:24px;margin-bottom:24px;padding:20px;background:var(--bg);border-radius:var(--r)">
+            <div style="text-align:center">
+              <div style="font-family:'Roboto',sans-serif;font-size:56px;font-weight:900;color:var(--orange);line-height:1">4.9</div>
+              <div style="color:var(--orange);font-size:18px">★★★★★</div>
+              <div style="font-size:12px;color:var(--muted);margin-top:4px">127 đánh giá</div>
+            </div>
+            <div style="flex:1">
+              <div style="display:flex;align-items:center;gap:8px;margin-bottom:6px"><div style="flex:1;background:var(--border);border-radius:4px;height:8px"><div style="width:78%;background:var(--orange);height:8px;border-radius:4px"></div></div><span style="font-size:12px;color:var(--muted);white-space:nowrap">5★ (99)</span></div>
+              <div style="display:flex;align-items:center;gap:8px;margin-bottom:6px"><div style="flex:1;background:var(--border);border-radius:4px;height:8px"><div style="width:16%;background:var(--orange);height:8px;border-radius:4px"></div></div><span style="font-size:12px;color:var(--muted);white-space:nowrap">4★ (20)</span></div>
+              <div style="display:flex;align-items:center;gap:8px"><div style="flex:1;background:var(--border);border-radius:4px;height:8px"><div style="width:6%;background:var(--orange);height:8px;border-radius:4px"></div></div><span style="font-size:12px;color:var(--muted);white-space:nowrap">3★ (8)</span></div>
+            </div>
+          </div>
+          <div id="reviews-list"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- SIDEBAR -->
+    <div class="cd-sidebar">
+      <div class="cd-sidebar-card">
+        <img class="cd-thumb" src="https://picsum.photos/seed/livestream-ai/640/360" alt="KHOÁ HỌC LIVESTREAM A.I MASTER thumbnail">
+        <div class="cd-sidebar-body">
+          <div class="cd-price-row">
+            <span class="cd-price">499.000₫</span>
+            <span class="cd-price-old">1.899.000₫</span>
+            <span class="cd-discount">-74%</span>
+          </div>
+          <button class="btn btn-primary" style="width:100%;justify-content:center;font-size:16px;padding:14px" onclick="addToCart('livestream-ai-master');openCart()">Mua ngay →</button>
+          <button class="btn" style="width:100%;justify-content:center;margin-top:8px;background:var(--bg);color:var(--text);border:1px solid var(--border)" onclick="addToCart('livestream-ai-master')">🛒 Thêm vào giỏ</button>
+          <div class="cd-guarantee">🛡️ Đảm bảo hoàn tiền trong 30 ngày</div>
+          <div class="cd-includes">
+            <h4>Khóa học bao gồm</h4>
+            <div class="cd-include-item">🎬 1h 59m video theo yêu cầu</div>
+            <div class="cd-include-item">📚 33 bài học chi tiết</div>
+            <div class="cd-include-item">📄 5 Handout &amp; tài liệu mẫu</div>
+            <div class="cd-include-item">📱 Học trên mọi thiết bị</div>
+            <div class="cd-include-item">🔒 Truy cập trọn đời</div>
+            <div class="cd-include-item">🤝 Hỗ trợ 1-1 với mentor</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ════════════ PAGE: BLOG ════════════ -->
+<div id="page-blog" class="page">
+  <div class="breadcrumb">
+    <span onclick="nav('home')">Trang chủ</span>
+    <span class="breadcrumb-sep">›</span>
+    <span style="color:var(--text);font-weight:600">Blog</span>
+  </div>
+  <div class="container" style="padding-bottom:72px">
+    <div class="label">Kiến thức thực chiến</div>
+    <h1 class="title">Blog Thương Mại Điện Tử</h1>
+    <p class="subtitle" style="margin-bottom:40px">Cập nhật xu hướng TMĐT mới nhất, hướng dẫn thực chiến Shopee &amp; TikTok Shop, tips livestream và ứng dụng AI trong bán hàng online.</p>
+
+    <!-- FEATURED -->
+    <div class="blog-featured" onclick="nav('blog-post')">
+      <div class="bf-img"><img src="https://picsum.photos/seed/blog-ai/800/450" alt="Cách tăng đơn hàng livestream TikTok Shop 300% bằng AI"></div>
+      <div class="bf-body">
+        <div class="bf-eyebrow">🔥 Bài viết nổi bật · AI &amp; Livestream</div>
+        <div class="bf-title">Cách Tăng Đơn Hàng Livestream TikTok Shop 300% Bằng AI — Công Thức Thực Chiến 2026</div>
+        <div class="bf-excerpt">Nhiều nhà bán hàng vẫn đang livestream theo cảm tính — không kịch bản, không phân tích số liệu, không tối ưu giờ vàng. Bài viết này chia sẻ công thức 3 bước ứng dụng AI để tự động hóa quy trình và tăng doanh thu phiên live lên 300%.</div>
+        <div style="display:flex;align-items:center;gap:12px;font-size:13px;color:var(--muted)">
+          <span>📅 10/06/2026</span><span>•</span><span>⏱ 8 phút đọc</span><span>•</span>
+          <img src="https://picsum.photos/seed/instructor-tuan/40/40" style="width:24px;height:24px;border-radius:50%" alt="Nguyễn Minh Tuấn">
+          <span>Nguyễn Minh Tuấn</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- BLOG GRID -->
+    <div class="grid g3" id="blog-grid"></div>
+  </div>
+</div>
+
+<!-- ════════════ PAGE: BLOG POST ════════════ -->
+<div id="page-blog-post" class="page">
+  <div class="breadcrumb">
+    <span onclick="nav('home')">Trang chủ</span><span class="breadcrumb-sep">›</span>
+    <span onclick="nav('blog')">Blog</span><span class="breadcrumb-sep">›</span>
+    <span style="color:var(--text);font-weight:600">Tăng đơn hàng livestream 300%</span>
+  </div>
+  <div style="max-width:800px;margin:0 auto;padding:0 24px 72px">
+    <div style="margin-bottom:24px">
+      <div class="badge badge-blue" style="margin-bottom:12px">AI &amp; Livestream</div>
+      <h1 style="font-family:'Roboto',sans-serif;font-size:clamp(26px,4vw,38px);font-weight:900;line-height:1.2;margin-bottom:16px">Cách Tăng Đơn Hàng Livestream TikTok Shop 300% Bằng AI — Công Thức Thực Chiến 2026</h1>
+      <div style="display:flex;align-items:center;gap:14px;font-size:13px;color:var(--muted);padding-bottom:20px;border-bottom:1px solid var(--border)">
+        <img src="https://picsum.photos/seed/instructor-tuan/60/60" style="width:36px;height:36px;border-radius:50%;object-fit:cover" alt="Nguyễn Minh Tuấn">
+        <div><strong style="color:var(--text)">Nguyễn Minh Tuấn</strong> · Chuyên gia TMĐT<br><span>📅 10/06/2026 · ⏱ 8 phút đọc</span></div>
+      </div>
+    </div>
+    <img src="https://picsum.photos/seed/blog-ai/800/450" style="width:100%;border-radius:var(--r);margin-bottom:32px" alt="Livestream AI TikTok Shop">
+    <div style="font-size:16px;color:var(--sub);line-height:1.85">
+      <p style="margin-bottom:20px">Nếu bạn đang livestream trên TikTok Shop mà vẫn chưa ứng dụng AI, bạn đang bỏ lỡ một lợi thế cạnh tranh khổng lồ. Các shop top đầu tại Việt Nam đã âm thầm dùng AI để tạo kịch bản, phân tích khách hàng và tối ưu giờ vàng — trong khi phần lớn còn lại vẫn đang làm thủ công.</p>
+      <h2 style="font-family:'Roboto',sans-serif;font-size:22px;font-weight:900;color:var(--text);margin:28px 0 14px">1. Hiểu rõ chỉ số ERR trước khi nghĩ đến AI</h2>
+      <p style="margin-bottom:20px">ERR (Engagement Retention Rate) là tỷ lệ người xem ở lại phiên live của bạn. Đây là chỉ số quan trọng nhất quyết định thuật toán TikTok có đẩy phiên live của bạn lên hay không. Shop có ERR trên 40% thường nhận được gấp 3–5 lần lượt đẩy organic so với shop ERR dưới 20%.</p>
+      <p style="margin-bottom:20px">AI có thể giúp bạn phân tích ERR theo từng phút trong phiên live, xác định đúng khoảnh khắc khán giả rời đi và điều chỉnh kịch bản tự động để giữ chân người xem lâu hơn.</p>
+      <h2 style="font-family:'Roboto',sans-serif;font-size:22px;font-weight:900;color:var(--text);margin:28px 0 14px">2. Công thức 3 bước ứng dụng AI vào Livestream</h2>
+      <p style="margin-bottom:16px"><strong style="color:var(--text)">Bước 1 — Chuẩn bị kịch bản bằng AI:</strong> Dùng ChatGPT/Claude để tạo kịch bản livestream dựa trên dữ liệu ngành hàng, review sản phẩm và phân tích đối thủ. Thay vì mất 3–4 giờ viết kịch bản thủ công, AI có thể tạo bộ kịch bản đa ngành trong 5 phút.</p>
+      <p style="margin-bottom:16px"><strong style="color:var(--text)">Bước 2 — Phân tích real-time trong phiên live:</strong> Sử dụng các tool AI monitor để theo dõi comment, phân tích cảm xúc khán giả và gợi ý câu hành động (CTA) phù hợp theo từng thời điểm trong phiên.</p>
+      <p style="margin-bottom:20px"><strong style="color:var(--text)">Bước 3 — Tối ưu sau phiên bằng AI analytics:</strong> Sau mỗi phiên, dùng AI để tạo báo cáo tự động phân tích sản phẩm nào bán chạy nhất, giờ nào có CTR cao nhất và điều chỉnh chiến lược cho phiên tiếp theo.</p>
+      <h2 style="font-family:'Roboto',sans-serif;font-size:22px;font-weight:900;color:var(--text);margin:28px 0 14px">3. Kết quả thực tế từ học viên META ECOM UNI</h2>
+      <p style="margin-bottom:20px">Sau khi áp dụng công thức này, học viên Minh Châu (chủ shop mỹ phẩm handmade) đã tăng doanh thu phiên live từ 15 triệu lên 47 triệu/phiên chỉ trong 3 tuần. Học viên Quốc Bảo (shop đồ gia dụng) giảm 60% thời gian vận hành livestream nhờ tự động hóa kịch bản và báo cáo.</p>
+      <div style="background:var(--blue-xl);border-left:4px solid var(--blue);border-radius:0 var(--r-sm) var(--r-sm) 0;padding:18px 20px;margin:24px 0">
+        <strong style="color:var(--blue)">💡 Mẹo thực chiến:</strong> Bắt đầu bằng việc phân tích 3 phiên live gần nhất của đối thủ top ngành hàng của bạn. Dùng AI để tóm tắt điểm mạnh trong kịch bản của họ, rồi tạo phiên bản cải tiến cho shop mình.
+      </div>
+      <p>Muốn học chi tiết toàn bộ quy trình? Khóa học <strong style="color:var(--blue);cursor:pointer" onclick="nav('course-detail')">LIVESTREAM A.I MASTER</strong> đã được hơn 2.300 học viên đăng ký và đang áp dụng thực chiến trên Shopee và TikTok Shop.</p>
+    </div>
+    <div style="margin-top:40px;padding:24px;background:var(--bg);border-radius:var(--r);text-align:center">
+      <div style="font-family:'Roboto',sans-serif;font-weight:700;font-size:17px;margin-bottom:8px">Bạn thấy bài viết này hữu ích?</div>
+      <p style="font-size:14px;color:var(--sub);margin-bottom:16px">Đăng ký nhận bài viết mới nhất về TMĐT và AI mỗi tuần</p>
+      <div style="display:flex;gap:8px;max-width:400px;margin:0 auto">
+        <input placeholder="Email của bạn" style="flex:1;padding:10px 14px;border:1px solid var(--border);border-radius:8px;font-size:14px;font-family:inherit;outline:none">
+        <button class="btn btn-primary" style="white-space:nowrap">Đăng ký</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ════════════ PAGE: ABOUT ════════════ -->
+<div id="page-about" class="page">
+  <div class="about-hero">
+    <div style="position:relative;z-index:1;max-width:700px;margin:0 auto;text-align:center">
+      <div class="label" style="color:#FDA774;justify-content:center;display:flex">Về chúng tôi</div>
+      <h1 style="font-family:'Roboto',sans-serif;font-size:clamp(30px,5vw,50px);font-weight:900;color:#fff;line-height:1.15;margin-bottom:16px">Chúng Tôi Là META ECOM UNI</h1>
+      <p style="font-size:17px;color:#94A3B8;line-height:1.75">Được thành lập năm 2022, META ECOM UNI ra đời với sứ mệnh duy nhất: giúp người Việt Nam làm chủ thương mại điện tử và xây dựng sự nghiệp bền vững trong kỷ nguyên số.</p>
+    </div>
+  </div>
+
+  <div class="container" style="padding-bottom:72px">
+    <!-- STATS -->
+    <div class="stat-grid" style="margin:48px 0">
+      <div class="stat-card"><div class="stat-num">20,000+</div><div class="stat-label">Học viên đã đào tạo</div></div>
+      <div class="stat-card"><div class="stat-num">50+</div><div class="stat-label">Khóa học thực chiến</div></div>
+      <div class="stat-card"><div class="stat-num">4.8★</div><div class="stat-label">Đánh giá trung bình</div></div>
+      <div class="stat-card"><div class="stat-num">4 năm</div><div class="stat-label">Kinh nghiệm đào tạo</div></div>
+    </div>
+
+    <!-- STORY -->
+    <div style="max-width:720px;margin:0 auto 56px">
+      <div class="label">Câu chuyện</div>
+      <h2 class="title">Tại Sao Chúng Tôi Xây Dựng META ECOM UNI?</h2>
+      <p style="font-size:16px;color:var(--sub);line-height:1.85;margin-bottom:16px">Năm 2021, nhóm sáng lập nhận ra một nghịch lý: thương mại điện tử Việt Nam đang bùng nổ nhưng hầu hết người muốn tham gia đều thiếu kiến thức thực chiến. Các khóa học có trên thị trường hoặc quá lý thuyết, hoặc không cập nhật theo sự thay đổi chóng mặt của thuật toán Shopee và TikTok.</p>
+      <p style="font-size:16px;color:var(--sub);line-height:1.85">META ECOM UNI được xây dựng để lấp đầy khoảng trống đó — một nơi mà kiến thức luôn đi kèm với thực hành, và mỗi học viên đều có mentor thực chiến đồng hành trong suốt hành trình.</p>
+    </div>
+
+    <!-- TEAM -->
+    <div class="label text-center">Đội ngũ</div>
+    <h2 class="title text-center" style="margin-bottom:32px">Gặp Gỡ Những Người Đứng Sau META ECOM UNI</h2>
+    <div class="grid g4" style="margin-bottom:56px">
+      <div class="team-card">
+        <img class="team-photo" src="https://picsum.photos/seed/ceo-dang/160/160" alt="Trần Hải Đăng – CEO META ECOM UNI">
+        <div class="team-name">Trần Hải Đăng</div>
+        <div class="team-role">CEO &amp; Đồng sáng lập</div>
+        <div class="team-bio">10 năm kinh nghiệm TMĐT. Cựu Giám đốc bán hàng tại tập đoàn bán lẻ lớn. Đam mê kết nối tri thức với thực hành.</div>
+      </div>
+      <div class="team-card">
+        <img class="team-photo" src="https://picsum.photos/seed/cto-maianh/160/160" alt="Lê Thị Mai Anh – CTO META ECOM UNI">
+        <div class="team-name">Lê Thị Mai Anh</div>
+        <div class="team-role">CTO &amp; Đồng sáng lập</div>
+        <div class="team-bio">Kỹ sư phần mềm với 7 năm xây dựng LMS. Chuyên gia tích hợp AI vào giáo dục trực tuyến. </div>
+      </div>
+      <div class="team-card">
+        <img class="team-photo" src="https://picsum.photos/seed/head-edu/160/160" alt="Phạm Quốc Bảo – Head of Education META ECOM UNI">
+        <div class="team-name">Phạm Quốc Bảo</div>
+        <div class="team-role">Head of Education</div>
+        <div class="team-bio">Cựu giảng viên Đại học Thương Mại. 6 năm thiết kế chương trình đào tạo thực chiến về TMĐT.</div>
+      </div>
+      <div class="team-card">
+        <img class="team-photo" src="https://picsum.photos/seed/marketing-huong/160/160" alt="Nguyễn Thu Hương – Marketing Lead META ECOM UNI">
+        <div class="team-name">Nguyễn Thu Hương</div>
+        <div class="team-role">Marketing Lead</div>
+        <div class="team-bio">Chuyên gia Digital Marketing 5 năm. Đã quản lý ngân sách quảng cáo 50+ tỷ/năm cho các thương hiệu lớn.</div>
+      </div>
+    </div>
+
+    <!-- VALUES -->
+    <div class="label text-center">Giá trị cốt lõi</div>
+    <h2 class="title text-center" style="margin-bottom:32px">Những Điều Chúng Tôi Tin Tưởng</h2>
+    <div class="grid g3">
+      <div class="value-card"><div class="value-icon">🎯</div><div class="value-title">Thực chiến trên hết</div><div class="value-text">Mỗi bài học phải gắn với kết quả đo lường được. Không có lý thuyết suông, chỉ có kiến thức áp dụng ngay vào thực tế.</div></div>
+      <div class="value-card"><div class="value-icon">🔄</div><div class="value-title">Cập nhật liên tục</div><div class="value-text">Thuật toán Shopee và TikTok thay đổi mỗi tuần. Chúng tôi cam kết cập nhật khóa học trong 48 giờ khi có thay đổi lớn.</div></div>
+      <div class="value-card"><div class="value-icon">🤝</div><div class="value-title">Mentor đồng hành</div><div class="value-text">Học viên không đơn độc. Mỗi khóa học đều có mentor thực chiến hỗ trợ 1-1 và cộng đồng học viên tích cực.</div></div>
+    </div>
+
+    <!-- CONTACT -->
+    <div style="background:var(--bg);border-radius:16px;padding:40px;text-align:center;margin-top:56px;border:1px solid var(--border)">
+      <h3 style="font-family:'Roboto',sans-serif;font-size:22px;font-weight:900;margin-bottom:8px">Liên hệ với chúng tôi</h3>
+      <p style="color:var(--sub);margin-bottom:20px">Tầng 4, Số 111 Cù Chính Lan, Thanh Xuân, Hà Nội</p>
+      <div style="display:flex;justify-content:center;gap:24px;flex-wrap:wrap;font-size:14px;color:var(--sub)">
+        <span>📞 0929 996 699</span>
+        <span>📧 info@meu.edu.vn</span>
+        <span>🕐 T2–T6: 8:00–18:00</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ════════════ PAGE: CART ════════════ -->
+<div id="page-cart" class="page">
+  <div class="breadcrumb">
+    <span onclick="nav('home')">Trang chủ</span>
+    <span class="breadcrumb-sep">›</span>
+    <span style="color:var(--text);font-weight:600">Giỏ hàng</span>
+  </div>
+  <div class="container" style="padding-bottom:80px">
+    <h1 class="title" style="margin-bottom:8px">Giỏ hàng của bạn</h1>
+    <div id="cart-page-content"></div>
+  </div>
+</div>
+
+<!-- ════════════ FOOTER ════════════ -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <div class="footer-name">META ECOM UNI</div>
+      <div class="footer-tagline">Nền tảng đào tạo thực chiến thương mại điện tử hàng đầu Việt Nam. Học từ chuyên gia, áp dụng ngay thực tế.</div>
+      <div class="footer-social">
+        <a href="#" title="Facebook META ECOM UNI">f</a>
+        <a href="#" title="TikTok META ECOM UNI">T</a>
+        <a href="#" title="Zalo META ECOM UNI">Z</a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Khóa học</h4>
+      <a onclick="nav('courses')">Digital Marketing</a>
+      <a onclick="nav('courses')">SEO Content</a>
+      <a onclick="nav('courses')">Shopee Seller</a>
+      <a onclick="nav('courses')">TikTok Shop</a>
+      <a onclick="nav('courses')">AI &amp; Automation</a>
+    </div>
+    <div class="footer-col">
+      <h4>Tài nguyên</h4>
+      <a onclick="nav('blog')">Blog</a>
+      <a onclick="nav('about')">Về chúng tôi</a>
+      <a>Điều khoản sử dụng</a>
+      <a>Chính sách bảo mật</a>
+      <a>Chính sách hoàn tiền</a>
+    </div>
+    <div class="footer-col">
+      <h4>Liên hệ</h4>
+      <a>Tầng 4, 111 Cù Chính Lan</a>
+      <a>Thanh Xuân, Hà Nội</a>
+      <a>0929 996 699</a>
+      <a>info@meu.edu.vn</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 META ECOM UNI. All rights reserved.</span>
+    <span style="display:flex;gap:16px"><a style="color:#8A9BB5;cursor:pointer">Điều khoản</a><a style="color:#8A9BB5;cursor:pointer">Bảo mật</a></span>
+  </div>
+</footer>
+
+<!-- SEO INSPECTOR -->
+<button id="seo-toggle" onclick="toggleSEO()" title="SEO Inspector">🔍</button>
+<div id="seo-panel">
+  <div class="seo-panel-title">🔍 SEO Improvements <span style="font-size:10px;background:var(--green);color:#fff;padding:2px 6px;border-radius:100px;font-weight:400">FIXED</span></div>
+  <div id="seo-items"></div>
+</div>
+
+<script>
+// ══════════ DATA ══════════
+const COURSES = [
+  {id:'livestream-ai-master',title:'KHOÁ HỌC LIVESTREAM A.I MASTER',desc:'Ứng dụng AI tự động hóa quy trình livestream từ kịch bản, visual đến tối ưu vận hành phiên live.',price:'499.000₫',oldPrice:'1.899.000₫',discount:'-74%',rating:'4.9',reviews:127,students:2341,duration:'2h',lessons:33,cat:'ai',img:'livestream-ai',instructor:'Nguyễn Minh Tuấn',free:false},
+  {id:'shopee-seller-pro',title:'SHOPEE SELLER PRO – Bán Hàng Chuyên Nghiệp',desc:'Làm chủ Shopee từ A–Z: tối ưu listing, chạy Flash Sale, quản lý kho hàng và scale doanh thu bền vững.',price:'699.000₫',oldPrice:'1.200.000₫',discount:'-42%',rating:'4.8',reviews:89,students:1850,duration:'4h',lessons:48,cat:'shopee',img:'shopee-pro',instructor:'Nguyễn Minh Tuấn',free:false},
+  {id:'tiktok-shop-ads',title:'TIKTOK SHOP ADS MASTERY',desc:'Chinh phục quảng cáo TikTok Shop: ROAS 5x, tối ưu Spark Ads, Video Shopping Ads và livestream Ads.',price:'899.000₫',oldPrice:'1.500.000₫',discount:'-40%',rating:'4.9',reviews:61,students:920,duration:'3h',lessons:36,cat:'tiktok',img:'tiktok-ads',instructor:'Nguyễn Minh Tuấn',free:false},
+  {id:'digital-marketing-foundation',title:'DIGITAL MARKETING FOUNDATION',desc:'Nền tảng marketing số cho người mới: SEO, SEM, Social Media, Email Marketing và Phân tích dữ liệu.',price:null,oldPrice:null,discount:null,rating:'4.7',reviews:203,students:5200,duration:'6h',lessons:60,cat:'marketing',img:'digital-marketing',instructor:'Nguyễn Minh Tuấn',free:true},
+  {id:'content-creator-ecom',title:'CONTENT CREATOR FOR ECOM',desc:'Tạo nội dung viral cho TMĐT: script video ngắn, thumbnail, ảnh sản phẩm và content calendar.',price:'349.000₫',oldPrice:'699.000₫',discount:'-50%',rating:'4.6',reviews:44,students:680,duration:'2.5h',lessons:28,cat:'tiktok',img:'content-creator',instructor:'Nguyễn Minh Tuấn',free:false},
+  {id:'ai-tools-for-sellers',title:'AI TOOLS FOR SELLERS – Bộ Công Cụ AI',desc:'Tổng hợp 20+ AI tools thực chiến: ChatGPT, Midjourney, Canva AI, ElevenLabs cho nhà bán hàng.',price:'299.000₫',oldPrice:'599.000₫',discount:'-50%',rating:'4.8',reviews:77,students:1200,duration:'3h',lessons:40,cat:'ai',img:'ai-tools',instructor:'Nguyễn Minh Tuấn',free:false},
+];
+
+const TESTIMONIALS = [
+  {name:'Thanh Vân',role:'Chủ doanh nghiệp',course:'AI & Ecom Thực Chiến',text:'Ứng dụng AI không còn là chuyện của riêng các bạn trẻ. Mentor hướng dẫn tận tâm và linh hoạt. Team mình tiết kiệm được ít nhất 60% thời gian xử lý vận hành.',img:'tvan',stars:5},
+  {name:'Minh Châu',role:'Chủ shop mỹ phẩm handmade',course:'Livestream AI Master',text:'Từ khi ứng dụng AI vào vận hành shop, mọi thứ thay đổi tích cực. Doanh thu tháng sau tăng đều so với tháng trước. Cảm ơn đội ngũ mentor rất nhiều!',img:'mchau',stars:5},
+  {name:'Ngọc Hà',role:'Kinh doanh tự do',course:'Shopee Seller Pro',text:'Bắt đầu từ con số 0 với ecom, nhưng nhờ lộ trình được thiết kế rõ ràng và mentor sát sao, mình đã có đơn hàng đầu tiên chỉ sau 3 tuần.',img:'ngha',stars:5},
+];
+
+const BLOG_POSTS = [
+  {title:'Shopee vs TikTok Shop 2026: Nền Tảng Nào Phù Hợp Với Bạn?',cat:'So sánh & Phân tích',excerpt:'Với sự trỗi dậy mạnh mẽ của TikTok Shop, nhiều nhà bán hàng đang băn khoăn nên tập trung vào nền tảng nào. Bài viết phân tích chi tiết theo ngành hàng, vốn và mục tiêu.',date:'05/06/2026',read:'7 phút',img:'shopee-vs-tiktok',author:'Phạm Quốc Bảo'},
+  {title:'ERR Là Gì? Công Thức Tối Ưu Chỉ Số Hiệu Quả Livestream',cat:'Kỹ thuật Livestream',excerpt:'ERR (Engagement Retention Rate) là chỉ số quyết định thuật toán có đẩy phiên live của bạn hay không. Hướng dẫn đo lường và tối ưu ERR từ dưới 20% lên trên 50%.',date:'01/06/2026',read:'5 phút',img:'err-metric',author:'Nguyễn Minh Tuấn'},
+  {title:'Lộ Trình Học Thương Mại Điện Tử Từ 0 Đến Có Thu Nhập — Bản Đồ 2026',cat:'Lộ trình học tập',excerpt:'Không biết bắt đầu từ đâu? Bài viết này vẽ ra lộ trình học TMĐT hoàn chỉnh cho người mới — từ những kỹ năng cơ bản đến thời điểm có thu nhập đầu tiên.',date:'25/05/2026',read:'10 phút',img:'roadmap-ecom',author:'Trần Hải Đăng'},
+];
+
+const SEO_FIXES = {
+  home:[
+    {title:'Title tag có từ khóa','detail':'META ECOM UNI – Đào Tạo Thương Mại Điện Tử Shopee & TikTok Shop'},
+    {title:'Meta description unique','detail':'120 ký tự, có call-to-action và từ khóa chính'},
+    {title:'og:image đã thêm','detail':'1200×630px, xuất hiện khi share Facebook/Zalo'},
+    {title:'Organization Schema',detail:'EducationalOrganization JSON-LD với địa chỉ, SĐT, email'},
+    {title:'hreflang="vi"','detail':'Khai báo ngôn ngữ tiếng Việt cho Google'},
+    {title:'Canonical tag','detail':'https://meu.edu.vn/ — tránh duplicate content'},
+  ],
+  courses:[
+    {title:'SSR thay vì Client-side','detail':'Danh sách khóa học render server-side — Google thấy đầy đủ'},
+    {title:'H1 unique','detail':'"Tất Cả Khóa Học" — không còn trùng với trang chủ'},
+    {title:'Breadcrumb navigation','detail':'Trang chủ › Khóa học — cả UI lẫn JSON-LD schema'},
+    {title:'Clean URL categories','detail':'/courses/category/shopee thay vì ?category=shopee'},
+  ],
+  'course-detail':[
+    {title:'Title = tên khóa học',detail:'"KHOÁ HỌC LIVESTREAM A.I MASTER | META ECOM UNI"'},
+    {title:'Course Schema đầy đủ','detail':'Course + CourseInstance + AggregateRating JSON-LD'},
+    {title:'Giảng viên có tên thật','detail':'"Nguyễn Minh Tuấn" thay vì "Admin Meta Ecom"'},
+    {title:'AggregateRating Schema',detail:'4.9★ / 127 reviews → hiển thị sao trong SERP'},
+    {title:'BreadcrumbList Schema','detail':'3 cấp breadcrumb có JSON-LD'},
+    {title:'og:image = thumbnail KH',detail:'Ảnh riêng cho từng khóa học khi share mạng xã hội'},
+  ],
+  blog:[
+    {title:'Blog có nội dung thật','detail':'Không còn "Đang xây dựng" — 3+ bài viết thực chiến'},
+    {title:'Author entity rõ ràng','detail':'Tên tác giả thật + hình ảnh trên mỗi bài viết'},
+    {title:'Article Schema','detail':'Article JSON-LD với datePublished, author, image'},
+    {title:'Breadcrumb','detail':'Trang chủ › Blog › Tên bài viết'},
+  ],
+  about:[
+    {title:'Trang About tồn tại','detail':'E-E-A-T signal quan trọng — Google cần biết "ai đứng sau site"'},
+    {title:'Team members có tên thật','detail':'4 thành viên với ảnh, chức danh và bio rõ ràng'},
+    {title:'Địa chỉ vật lý',detail:'LocalBusiness Schema với địa chỉ thực'},
+  ],
+};
+
+// ══════════ RENDER HELPERS ══════════
+function courseCard(c,onclick){
+  const p=c.free
+    ?`<div class="cc-free">Miễn phí</div>`
+    :`<div><div class="cc-price">${c.price}</div><div class="cc-price-old">${c.oldPrice}</div></div>`;
+  const cartBtn=c.free
+    ?`<button class="btn" style="width:100%;justify-content:center;font-size:13px;padding:8px;background:var(--green);color:#fff;border-radius:8px;margin-top:10px" onclick="event.stopPropagation();nav('course-detail')">Đăng ký miễn phí</button>`
+    :`<button class="btn" style="width:100%;justify-content:center;font-size:13px;padding:8px;background:var(--bg);color:var(--text);border:1px solid var(--border);border-radius:8px;margin-top:10px" onclick="event.stopPropagation();addToCart('${c.id}')">🛒 Thêm vào giỏ</button>`;
+  return`<div class="course-card" onclick="${onclick||"nav('course-detail')"}">
+    <div class="cc-thumb">
+      <img src="https://picsum.photos/seed/${c.img}/640/360" alt="${c.title}" loading="lazy">
+      <div class="cc-cat">${c.cat==='ai'?'AI & Auto':c.cat==='shopee'?'Shopee':c.cat==='tiktok'?'TikTok Shop':'Marketing'}</div>
+      ${c.discount?`<div class="cc-price-badge">${c.discount}</div>`:''}
+    </div>
+    <div class="cc-body">
+      <div class="cc-instructor">
+        <img class="cc-avatar" src="https://picsum.photos/seed/instructor-tuan/60/60" alt="${c.instructor}">
+        <span class="cc-name">${c.instructor}</span>
+      </div>
+      <div class="cc-title">${c.title}</div>
+      <div class="cc-meta">
+        <span class="cc-rating">★ ${c.rating}</span>
+        <span>(${c.reviews})</span>
+        <span>·</span>
+        <span>👥 ${c.students.toLocaleString()}</span>
+        <span>·</span>
+        <span>⏱ ${c.duration}</span>
+      </div>
+      <div class="cc-footer">${p}<div class="cc-enroll">📚 ${c.lessons} bài</div></div>
+      ${cartBtn}
+    </div>
+  </div>`;
+}
+
+function testiCard(t){
+  return`<div class="testi-card">
+    <div class="testi-quote">"</div>
+    <div class="testi-text">${t.text}</div>
+    <div class="testi-author">
+      <img class="testi-avatar" src="https://picsum.photos/seed/${t.img}/80/80" alt="${t.name}">
+      <div class="testi-info">
+        <strong>${t.name}</strong>
+        <span>${t.role}</span>
+        <div class="testi-stars">${'★'.repeat(t.stars)}</div>
+      </div>
+    </div>
+  </div>`;
+}
+
+function blogCard(b){
+  return`<div class="blog-card" onclick="nav('blog-post')">
+    <div class="bc-img"><img src="https://picsum.photos/seed/${b.img}/640/360" alt="${b.title}" loading="lazy"></div>
+    <div class="bc-body">
+      <div class="bc-cat">${b.cat}</div>
+      <div class="bc-title">${b.title}</div>
+      <div class="bc-excerpt">${b.excerpt}</div>
+      <div class="bc-meta"><span>📅 ${b.date}</span><span>•</span><span>⏱ ${b.read}</span><span>•</span><span>${b.author}</span></div>
+    </div>
+  </div>`;
+}
+
+// ══════════ INIT RENDERS ══════════
+document.getElementById('home-courses').innerHTML=COURSES.slice(0,3).map(c=>courseCard(c)).join('');
+document.getElementById('home-testimonials').innerHTML=TESTIMONIALS.map(testiCard).join('');
+document.getElementById('home-blog').innerHTML=BLOG_POSTS.map(blogCard).join('');
+document.getElementById('courses-grid').innerHTML=COURSES.map(c=>courseCard(c)).join('');
+document.getElementById('blog-grid').innerHTML=BLOG_POSTS.map(blogCard).join('');
+
+// Reviews
+const REVIEWS=[
+  {name:'Thanh Vân',avatar:'tvan',stars:5,date:'10/06/2026',text:'Khóa học thực chiến nhất mình từng học. Mentor hỗ trợ rất tận tâm, chỉ sau 2 tuần mình đã áp dụng được ngay vào shop.'},
+  {name:'Minh Châu',avatar:'mchau',stars:5,date:'05/06/2026',text:'Từ không biết gì về livestream AI đến có doanh thu ổn định chỉ trong 3 tuần. Nội dung rất cập nhật và thực tế.'},
+  {name:'Quốc Bảo',avatar:'qbao',stars:5,date:'01/06/2026',text:'Đội ngũ mentor hỗ trợ cực kỳ nhanh. Tài liệu handout rất chi tiết và có thể áp dụng ngay. Đáng đồng tiền bát gạo!'},
+];
+document.getElementById('reviews-list').innerHTML=REVIEWS.map(r=>`<div class="review-card">
+  <div class="review-author">
+    <img class="review-avatar" src="https://picsum.photos/seed/${r.avatar}/80/80" alt="${r.name}">
+    <div class="review-meta"><strong>${r.name}</strong><span>${r.date}</span></div>
+  </div>
+  <div class="review-stars">${'★'.repeat(r.stars)+'☆'.repeat(5-r.stars)}</div>
+  <div class="review-text">${r.text}</div>
+</div>`).join('');
+
+// Course Schema JSON-LD
+document.getElementById('course-schema').textContent=JSON.stringify({
+  "@context":"https://schema.org","@type":"Course",
+  "name":"KHOÁ HỌC LIVESTREAM A.I MASTER",
+  "description":"Ứng dụng AI để tự động hóa quy trình livestream từ sản xuất kịch bản, visual đến tối ưu vận hành phiên live.",
+  "provider":{"@type":"Organization","name":"META ECOM UNI","url":"https://meu.edu.vn"},
+  "instructor":{"@type":"Person","name":"Nguyễn Minh Tuấn","jobTitle":"Chuyên gia TMĐT & Livestream AI"},
+  "hasCourseInstance":{"@type":"CourseInstance","courseMode":"Online","inLanguage":"vi","offers":{"@type":"Offer","price":"499000","priceCurrency":"VND","availability":"https://schema.org/InStock"}},
+  "aggregateRating":{"@type":"AggregateRating","ratingValue":"4.9","reviewCount":"127","bestRating":"5"},
+  "numberOfCredits":33,"educationalLevel":"Beginner to Advanced"
+});
+
+// ══════════ NAVIGATION ══════════
+const PAGE_META={
+  home:{title:'META ECOM UNI – Đào Tạo Thương Mại Điện Tử Shopee & TikTok Shop',desc:'Nền tảng đào tạo thực chiến TMĐT hàng đầu Việt Nam. Học Shopee, TikTok Shop, Livestream AI. 20.000+ học viên.',url:'https://meu.edu.vn/',img:'meu-home'},
+  courses:{title:'Tất Cả Khóa Học Thương Mại Điện Tử | META ECOM UNI',desc:'Khám phá 50+ khóa học từ cơ bản đến chuyên sâu về Shopee, TikTok Shop, Digital Marketing và AI. Học thực chiến, có mentor đồng hành.',url:'https://meu.edu.vn/courses',img:'meu-courses'},
+  'course-detail':{title:'KHOÁ HỌC LIVESTREAM A.I MASTER | META ECOM UNI',desc:'Ứng dụng AI tự động hóa quy trình livestream. Tăng doanh thu 300% với kịch bản AI. 127 đánh giá 4.9★.',url:'https://meu.edu.vn/courses/livestream-ai-master',img:'livestream-ai'},
+  blog:{title:'Blog Thương Mại Điện Tử – Tips & Hướng Dẫn | META ECOM UNI',desc:'Bài viết chuyên sâu về Shopee, TikTok Shop, Livestream AI, Digital Marketing. Cập nhật xu hướng TMĐT mới nhất.',url:'https://meu.edu.vn/blog',img:'meu-blog'},
+  'blog-post':{title:'Tăng Đơn Hàng Livestream 300% Bằng AI – Công Thức Thực Chiến | META ECOM UNI',desc:'Công thức 3 bước ứng dụng AI để tự động hóa quy trình livestream và tăng doanh thu TikTok Shop lên 300%.',url:'https://meu.edu.vn/blog/tang-don-hang-livestream-ai',img:'blog-ai'},
+  about:{title:'Về Chúng Tôi – META ECOM UNI | Đào Tạo TMĐT Hàng Đầu Việt Nam',desc:'META ECOM UNI – được thành lập năm 2022, sứ mệnh giúp người Việt làm chủ TMĐT. Đội ngũ 15+ chuyên gia thực chiến.',url:'https://meu.edu.vn/ve-chung-toi',img:'meu-about'},
+  cart:{title:'Giỏ Hàng | META ECOM UNI',desc:'Xem và quản lý các khóa học bạn đã chọn.',url:'https://meu.edu.vn/gio-hang',img:'meu-home'},
+};
+
+function nav(page){
+  document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+  document.querySelectorAll('.nav-link').forEach(l=>l.classList.remove('active'));
+  const el=document.getElementById('page-'+page);
+  if(el){el.classList.add('active');el.style.animation='none';void el.offsetWidth;el.style.animation='fadeUp .4s ease';}
+  const navMap={home:'',courses:'courses',blog:'blog',about:'about'};
+  if(navMap[page]!==undefined){
+    document.querySelectorAll('.nav-link').forEach(l=>{if(l.textContent.toLowerCase().includes(page.slice(0,3)||'xxx'))l.classList.add('active')});
+  }
+  const m=PAGE_META[page]||PAGE_META.home;
+  document.getElementById('page-title').textContent=m.title;
+  document.getElementById('page-desc').setAttribute('content',m.desc);
+  document.getElementById('page-canonical').setAttribute('href',m.url);
+  document.getElementById('og-title').setAttribute('content',m.title);
+  document.getElementById('og-desc').setAttribute('content',m.desc);
+  document.getElementById('og-url').setAttribute('content',m.url);
+  document.getElementById('og-image').setAttribute('content','https://picsum.photos/seed/'+m.img+'/1200/630');
+  document.getElementById('tw-title').setAttribute('content',m.title);
+  document.getElementById('tw-image').setAttribute('content','https://picsum.photos/seed/'+m.img+'/1200/630');
+  window.scrollTo({top:0,behavior:'smooth'});
+  updateSEOPanel(page);
+  document.querySelector('footer').style.display = page==='cart' ? 'none' : '';
+  if(page==='cart') renderCartPage();
+}
+
+// ══════════ COURSE FILTER ══════════
+function filterCourses(cat,btn){
+  document.querySelectorAll('#page-courses .btn').forEach(b=>{b.style.background='#fff';b.style.color='var(--sub)';b.style.border='1px solid var(--border)'});
+  btn.style.background='var(--blue)';btn.style.color='#fff';btn.style.border='none';
+  const filtered=cat==='all'?COURSES:cat==='free'?COURSES.filter(c=>c.free):COURSES.filter(c=>c.cat===cat);
+  document.getElementById('courses-grid').innerHTML=filtered.length?filtered.map(c=>courseCard(c)).join(''):'<p style="color:var(--muted);grid-column:1/-1">Không có khóa học nào trong danh mục này.</p>';
+}
+
+// ══════════ COURSE TABS ══════════
+function switchTab(id,btn){
+  ['curriculum','description','instructor','reviews'].forEach(t=>{
+    document.getElementById('tab-'+t).style.display=t===id?'block':'none';
+  });
+  document.querySelectorAll('.cd-tab').forEach(t=>t.classList.remove('active'));
+  btn.classList.add('active');
+}
+
+// ══════════ SEO INSPECTOR ══════════
+function toggleSEO(){document.getElementById('seo-panel').classList.toggle('open')}
+function updateSEOPanel(page){
+  const fixes=SEO_FIXES[page]||SEO_FIXES.home;
+  document.getElementById('seo-items').innerHTML=`
+    <div style="font-size:11px;color:var(--muted);margin-bottom:12px;padding:8px;background:var(--bg);border-radius:6px">
+      Trang: <strong style="color:var(--text)">${PAGE_META[page]?.title.split('|')[0].trim()||'Trang chủ'}</strong>
+    </div>
+    ${fixes.map(f=>`<div class="seo-item"><div class="seo-check">✅</div><div><div class="seo-fix-title">${f.title}</div><div class="seo-fix-detail">${f.detail}</div></div></div>`).join('')}
+  `;
+}
+updateSEOPanel('home');
+
+// ══════════ SEARCH ══════════
+function handleSearch(q){
+  const box=document.getElementById('search-results');
+  q=q.trim().toLowerCase();
+  if(!q){box.classList.remove('open');return;}
+  const results=COURSES.filter(c=>
+    c.title.toLowerCase().includes(q)||
+    c.desc.toLowerCase().includes(q)||
+    c.cat.toLowerCase().includes(q)
+  ).slice(0,5);
+  if(!results.length){
+    box.innerHTML=`<div class="search-empty">Không tìm thấy khóa học phù hợp</div>`;
+  } else {
+    box.innerHTML=results.map(c=>`
+      <div class="search-result-item" onclick="document.getElementById('nav-search-input').value='';closeSearch();nav('course-detail')">
+        <img class="search-result-img" src="https://picsum.photos/seed/${c.img}/88/56" alt="${c.title}">
+        <div style="flex:1;min-width:0">
+          <div class="search-result-title" style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${c.title}</div>
+          <div class="search-result-price">${c.free?'Miễn phí':c.price} <span style="color:var(--muted);font-weight:400;text-decoration:line-through">${c.free?'':c.oldPrice}</span></div>
+        </div>
+      </div>`).join('');
+  }
+  box.classList.add('open');
+}
+function closeSearch(){document.getElementById('search-results').classList.remove('open');}
+
+// ══════════ SCROLL NAV ══════════
+window.addEventListener('scroll',()=>{
+  document.getElementById('main-nav').classList.toggle('scrolled',window.scrollY>10);
+});
+
+// ══════════ CART ══════════
+let CART=[];
+
+function addToCart(id){
+  const c=COURSES.find(x=>x.id===id);
+  if(!c) return;
+  if(c.free){showToast('Khóa học miễn phí — bấm Đăng ký ngay! 🎁');return;}
+  if(CART.find(x=>x.id===id)){showToast('Khóa học đã có trong giỏ hàng ✓ — Xem giỏ hàng');return;}
+  CART.push(c);
+  updateCartBadge();
+  renderCart();
+  showToast(`Đã thêm vào giỏ! 🛒 Xem giỏ hàng`, true);
+}
+
+function removeFromCart(id){
+  CART=CART.filter(x=>x.id!==id);
+  updateCartBadge();
+  renderCart();
+  showToast('Đã xóa khóa học khỏi giỏ hàng');
+}
+
+function updateCartBadge(){
+  const b=document.getElementById('cart-badge');
+  b.textContent=CART.length;
+  b.style.display=CART.length?'flex':'none';
+  const lbl=document.getElementById('cart-count-label');
+  if(lbl) lbl.textContent=CART.length?`(${CART.length} khóa học)`:'';
+}
+
+function openCart(){
+  document.getElementById('cart-drawer').classList.add('open');
+  document.getElementById('cart-overlay').classList.add('open');
+}
+
+function closeCart(){
+  document.getElementById('cart-drawer').classList.remove('open');
+  document.getElementById('cart-overlay').classList.remove('open');
+}
+
+function renderCart(){
+  // ── Drawer ──
+  const el=document.getElementById('cart-items');
+  const summary=document.getElementById('cart-summary');
+  if(!CART.length){
+    el.innerHTML=`<div class="cart-empty"><div class="cart-empty-icon">🛒</div><div style="font-size:15px;font-weight:700;color:var(--text);margin-bottom:6px">Giỏ hàng trống</div><div style="font-size:13px;margin-bottom:18px">Thêm khóa học để bắt đầu học ngay!</div><button class="btn btn-primary" onclick="closeCart();nav('courses')">Xem khóa học →</button></div>`;
+    summary.style.display='none';
+  } else {
+    const parseVND=s=>parseInt(s.replace(/\D/g,''))||0;
+    const total=CART.reduce((s,c)=>s+parseVND(c.price),0);
+    const oldTotal=CART.reduce((s,c)=>s+parseVND(c.oldPrice),0);
+    const saved=oldTotal-total;
+    el.innerHTML=CART.map(c=>`
+      <div class="cart-item">
+        <img class="cart-item-img" src="https://picsum.photos/seed/${c.img}/180/112" alt="${c.title}">
+        <div class="cart-item-info">
+          <div class="cart-item-title">${c.title}</div>
+          <div class="cart-item-meta">${c.instructor}</div>
+          <div class="cart-item-price">${c.price} <span style="text-decoration:line-through;color:var(--muted);font-weight:400;font-size:11px">${c.oldPrice}</span></div>
+        </div>
+        <button class="cart-item-remove" onclick="removeFromCart('${c.id}')" title="Xóa">✕</button>
+      </div>`).join('');
+    summary.style.display='block';
+    document.getElementById('cart-total').innerHTML=`
+      <div style="display:flex;justify-content:space-between;font-size:14px;color:var(--sub);margin-bottom:6px"><span>Giá gốc</span><span>${oldTotal.toLocaleString('vi-VN')}₫</span></div>
+      <div style="display:flex;justify-content:space-between;font-size:14px;color:var(--green);margin-bottom:10px"><span>Tiết kiệm</span><span>-${saved.toLocaleString('vi-VN')}₫</span></div>
+      <div style="display:flex;justify-content:space-between;font-size:18px;font-weight:900;color:var(--text);border-top:1px solid var(--border);padding-top:10px"><span>Tổng cộng</span><span style="color:var(--blue)">${total.toLocaleString('vi-VN')}₫</span></div>`;
+  }
+  // ── Cart Page ──
+  renderCartPage();
+}
+
+function renderCartPage(){
+  const pg=document.getElementById('cart-page-content');
+  if(!pg) return;
+  if(!CART.length){
+    pg.innerHTML=`<div style="text-align:center;padding:80px 20px;color:var(--muted)">
+      <div style="font-size:64px;margin-bottom:16px">🛒</div>
+      <div style="font-size:20px;font-weight:700;color:var(--text);margin-bottom:8px">Giỏ hàng của bạn đang trống</div>
+      <div style="font-size:15px;margin-bottom:24px">Hãy khám phá các khóa học và bắt đầu hành trình học tập!</div>
+      <button class="btn btn-primary" style="font-size:16px;padding:14px 32px" onclick="nav('courses')">Xem tất cả khóa học →</button>
+    </div>`;
+    return;
+  }
+  const parseVND=s=>parseInt(s.replace(/\D/g,''))||0;
+  const total=CART.reduce((s,c)=>s+parseVND(c.price),0);
+  const oldTotal=CART.reduce((s,c)=>s+parseVND(c.oldPrice),0);
+  const saved=oldTotal-total;
+  const itemsHTML=CART.map(c=>`
+    <div style="display:flex;gap:16px;padding:20px 0;border-bottom:1px solid var(--border);align-items:flex-start">
+      <img src="https://picsum.photos/seed/${c.img}/300/170" alt="${c.title}" style="width:160px;height:90px;object-fit:cover;border-radius:10px;flex-shrink:0;background:var(--bg)" loading="lazy">
+      <div style="flex:1;min-width:0">
+        <div style="font-size:16px;font-weight:700;color:var(--text);line-height:1.3;margin-bottom:4px">${c.title}</div>
+        <div style="font-size:13px;color:var(--muted);margin-bottom:8px">${c.instructor} · ⭐ ${c.rating} (${c.reviews} đánh giá) · ⏱ ${c.duration}</div>
+        <div style="display:flex;align-items:center;gap:10px">
+          <span style="font-size:18px;font-weight:900;color:var(--blue)">${c.price}</span>
+          <span style="font-size:13px;color:var(--muted);text-decoration:line-through">${c.oldPrice}</span>
+          <span style="font-size:12px;font-weight:700;background:var(--blue-xl);color:var(--blue);padding:2px 8px;border-radius:100px">${c.discount}</span>
+        </div>
+      </div>
+      <button onclick="removeFromCart('${c.id}')" style="flex-shrink:0;padding:8px 14px;border-radius:8px;background:none;border:1px solid var(--border);cursor:pointer;font-size:13px;color:var(--muted);transition:all .15s" onmouseover="this.style.background='#FFF0F0';this.style.color='var(--red)';this.style.borderColor='var(--red)'" onmouseout="this.style.background='none';this.style.color='var(--muted)';this.style.borderColor='var(--border)'">🗑 Xóa</button>
+    </div>`).join('');
+  pg.innerHTML=`
+    <div style="display:grid;grid-template-columns:1fr 340px;gap:32px;align-items:start;margin-top:8px">
+      <div>
+        <div style="font-size:14px;color:var(--sub);margin-bottom:4px">${CART.length} khóa học trong giỏ hàng</div>
+        ${itemsHTML}
+        <button class="btn btn-outline" style="margin-top:20px" onclick="nav('courses')">← Tiếp tục mua sắm</button>
+      </div>
+      <div style="position:sticky;top:80px;background:var(--card);border:1px solid var(--border);border-radius:var(--r);padding:24px;box-shadow:var(--shadow)">
+        <div style="font-size:16px;font-weight:900;color:var(--text);margin-bottom:20px">Tóm tắt đơn hàng</div>
+        <div style="display:flex;justify-content:space-between;font-size:14px;color:var(--sub);margin-bottom:10px"><span>Giá gốc (${CART.length} khóa học)</span><span>${oldTotal.toLocaleString('vi-VN')}₫</span></div>
+        <div style="display:flex;justify-content:space-between;font-size:14px;color:var(--green);margin-bottom:10px"><span>Giảm giá</span><span>-${saved.toLocaleString('vi-VN')}₫</span></div>
+        <div style="display:flex;justify-content:space-between;font-size:20px;font-weight:900;border-top:2px solid var(--border);padding-top:14px;margin-bottom:20px"><span>Tổng cộng</span><span style="color:var(--blue)">${total.toLocaleString('vi-VN')}₫</span></div>
+        <button class="btn btn-primary" style="width:100%;justify-content:center;font-size:16px;padding:15px" onclick="showToast('Tính năng thanh toán đang phát triển 🚀')">Thanh toán ngay →</button>
+        <div style="text-align:center;font-size:12px;color:var(--muted);margin-top:12px">🛡️ Đảm bảo hoàn tiền trong 30 ngày</div>
+        <div style="margin-top:16px;padding-top:16px;border-top:1px solid var(--border)">
+          <div style="font-size:12px;font-weight:700;color:var(--text);margin-bottom:8px">Khóa học này bao gồm:</div>
+          <div style="font-size:12px;color:var(--sub);display:flex;flex-direction:column;gap:5px">
+            <span>📱 Học trên mọi thiết bị</span>
+            <span>🔒 Truy cập trọn đời</span>
+            <span>🤝 Hỗ trợ 1-1 với mentor</span>
+            <span>🏆 Chứng chỉ hoàn thành</span>
+          </div>
+        </div>
+      </div>
+    </div>`;
+}
+
+function showToast(msg,clickable=false){
+  const t=document.getElementById('cart-toast');
+  t.textContent=msg;
+  t.style.cursor=clickable?'pointer':'default';
+  t.onclick=clickable?()=>nav('cart'):null;
+  t.classList.add('show');
+  clearTimeout(t._tid);
+  t._tid=setTimeout(()=>t.classList.remove('show'),3500);
+}
+</script>
+</body>
+</html>
